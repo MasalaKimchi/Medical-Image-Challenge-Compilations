@@ -160,10 +160,14 @@ test("failed storage writes keep session saves when another tab changes the stor
   await peer.close();
 });
 
-test("saved comparison retains caveats and calendar omits unconfirmed deadlines", async ({ page }) => {
-  await page.goto("/v1/");
+test("November review hides closed entry and exports confirmed deadlines while retaining provisional caveats", async ({ page }) => {
+  await page.clock.setFixedTime(new Date("2026-11-11T16:00:00Z"));
+  await page.goto("/v1/?search=SIPAIM");
+  await expect(rows(page)).toHaveCount(0);
+  await page.locator('#scopeNav [data-scope="all"]').click();
+  await expect(rows(page)).toContainText("Registered teams only");
   const search = page.getByRole("searchbox", { name: "Search challenges" });
-  for (const [query, id] of [["SIPAIM", "sipaimtem26"], ["UMUD", "umud26"]]) {
+  for (const [query, id] of [["SIPAIM", "sipaimtem26"], ["CHIMERA", "chimera-agent26"]]) {
     await search.fill(query);
     await page.locator(`.save-button[data-save="${id}"]`).click();
   }
@@ -173,8 +177,9 @@ test("saved comparison retains caveats and calendar omits unconfirmed deadlines"
   await page.locator("#compareSaved").click();
   await expect(page.locator("#detailDialog")).toBeVisible();
   await expect(page.locator("#dialogBody")).toContainText("SIPAIM");
-  await expect(page.locator("#dialogBody")).toContainText("UMUD");
-  await expect(page.locator("#dialogBody")).toContainText(/conflict/i);
+  await expect(page.locator("#dialogBody")).toContainText("CHIMERA");
+  await expect(page.locator("#dialogBody")).toContainText(/provisional/i);
+  await expect(page.locator("#dialogBody")).toContainText("13 Nov 2026 at 23:59:59 CET");
   await page.keyboard.press("Escape");
   const [download] = await Promise.all([
     page.waitForEvent("download"),
@@ -185,9 +190,11 @@ test("saved comparison retains caveats and calendar omits unconfirmed deadlines"
   let calendar = "";
   for await (const chunk of stream) calendar += chunk.toString();
   expect(calendar).toContain("BEGIN:VCALENDAR");
-  expect(calendar).toContain("UID:sipaimtem26-registration@");
-  expect(calendar).toContain("DTSTART;VALUE=DATE:20261109");
-  expect(calendar).not.toContain("UID:sipaimtem26-final@");
+  expect(calendar).toContain("UID:sipaimtem26-final@");
+  expect(calendar).toContain("DTSTART;VALUE=DATE:20261113");
+  expect(calendar).not.toContain("UID:sipaimtem26-registration@");
+  expect(calendar).not.toContain("UID:chimera-agent26-round-2@");
+  expect(calendar).not.toContain("UID:chimera-agent26-validation-2@");
 });
 
 test("untrusted labels and search stay text and source links use HTTPS", async ({ page }) => {

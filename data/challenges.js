@@ -130,7 +130,7 @@ window.CHALLENGES = [
     "venue": "MICCAI 2026",
     "platform": "Codabench",
     "url": "https://www.codabench.org/competitions/15553/",
-    "statusNote": "Validation submissions closed 20 Aug; Docker testing runs 20–31 Aug 2026.",
+    "statusNote": "Validation submissions closed 20 Aug and Docker testing closed 31 Aug 2026. The Codabench source is currently protected by a bot check; the earlier verification date is retained.",
     "dataAvailable": "on-registration",
     "taskType": [
       "segmentation",
@@ -236,7 +236,7 @@ window.CHALLENGES = [
     "venue": "MICCAI 2026",
     "platform": "Synapse",
     "url": "https://fomo26.github.io/",
-    "statusNote": "Registration and final-test submissions remain open through 30 Aug 2026; validation closed 21 Aug.",
+    "statusNote": "Validation closed 21 Aug and final-test submissions closed 30 Aug 2026 at 11:59 PM PST. Final rankings were published 4 Sep and the MICCAI event took place 1 Oct.",
     "dataAvailable": "public",
     "taskType": [
       "classification",
@@ -256,14 +256,14 @@ window.CHALLENGES = [
     "prizeType": "cash",
     "venueFamily": "MICCAI",
     "venueType": "conference",
-    "lastVerifiedISO": "2026-08-29",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "FOMO26 official page",
         "url": "https://fomo26.github.io/",
         "type": "platform",
-        "lastCheckedISO": "2026-08-29"
+        "lastCheckedISO": "2026-11-11"
       }
     ],
     "phases": [
@@ -359,14 +359,14 @@ window.CHALLENGES = [
     "prizeType": "cash",
     "venueFamily": "MICCAI",
     "venueType": "conference",
-    "lastVerifiedISO": "2026-10-25",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "CMRxRecon official page",
         "url": "https://cmrx.chihucloud.com/2026/",
         "type": "organizer",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       }
     ],
     "phases": [
@@ -444,7 +444,7 @@ window.CHALLENGES = [
     "venue": "MICCAI 2026",
     "platform": "grand-challenge.org",
     "url": "https://hecktor26.grand-challenge.org/",
-    "statusNote": "Testing submissions closed 25 Jul and the final report was due 8 Aug; the top-five announcement was scheduled for 20 Aug 2026.",
+    "statusNote": "Testing submissions closed 25 Jul and final reports were due 8 Aug 2026. The revised timeline lists the top-five announcement for 13 Aug and the workshop for 1 Oct; no new submission round is confirmed.",
     "dataAvailable": "on-registration",
     "taskType": [
       "segmentation",
@@ -464,14 +464,14 @@ window.CHALLENGES = [
     "prizeType": "cash",
     "venueFamily": "MICCAI",
     "venueType": "conference",
-    "lastVerifiedISO": "2026-07-31",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "HECKTOR official page",
         "url": "https://hecktor26.grand-challenge.org/",
         "type": "platform",
-        "lastCheckedISO": "2026-07-31"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "awards",
@@ -479,6 +479,13 @@ window.CHALLENGES = [
         "url": "https://hecktor26.grand-challenge.org/prizes/",
         "type": "organizer",
         "lastCheckedISO": "2026-10-25"
+      },
+      {
+        "id": "timeline",
+        "label": "HECKTOR 2026 revised timeline",
+        "url": "https://hecktor26.grand-challenge.org/timeline/",
+        "type": "platform",
+        "lastCheckedISO": "2026-11-11"
       }
     ],
     "phases": [
@@ -511,7 +518,8 @@ window.CHALLENGES = [
         "rolling": false,
         "state": "completed",
         "sourceIds": [
-          "official"
+          "official",
+          "timeline"
         ]
       },
       {
@@ -534,7 +542,7 @@ window.CHALLENGES = [
         "id": "results",
         "type": "results",
         "label": "Top-five announcement",
-        "startISO": "2026-08-20",
+        "startISO": "2026-08-13",
         "endISO": null,
         "startEstimated": false,
         "endEstimated": false,
@@ -543,7 +551,7 @@ window.CHALLENGES = [
         "rolling": false,
         "state": "active",
         "sourceIds": [
-          "official"
+          "timeline"
         ]
       }
     ]
@@ -575,21 +583,21 @@ window.CHALLENGES = [
     "prizeType": "none",
     "venueFamily": "MICCAI",
     "venueType": "conference",
-    "lastVerifiedISO": "2026-10-25",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "PENGWIN official page",
         "url": "https://pengwin2026.grand-challenge.org/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "timeline",
         "label": "PENGWIN 2026 timeline",
         "url": "https://pengwin2026.grand-challenge.org/timeline/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       }
     ],
     "phases": [
@@ -683,7 +691,7 @@ window.CHALLENGES = [
     "venue": "MICCAI 2026",
     "platform": "grand-challenge.org",
     "url": "https://learn2reg.grand-challenge.org/",
-    "statusNote": "2026 tasks are hosted on Codabench. Current submission availability and deadlines could not be reverified on 25 Oct; the previous verification stamp is retained. Check each task platform before joining.",
+    "statusNote": "2026 tasks are hosted on Codabench. Current submission availability and deadlines could not be reverified on 11 Nov; the previous verification stamp is retained. Check each task platform before joining.",
     "dataAvailable": "on-registration",
     "taskType": [
       "registration"
@@ -709,7 +717,21 @@ window.CHALLENGES = [
         "label": "Learn2Reg official page",
         "url": "https://learn2reg.grand-challenge.org/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
+      },
+      {
+        "id": "task-1",
+        "label": "PSMAReg 2026 task platform (bot check; not reverified)",
+        "url": "https://www.codabench.org/competitions/15724/",
+        "type": "platform",
+        "lastCheckedISO": null
+      },
+      {
+        "id": "task-2",
+        "label": "Learn2Breath 2026 task platform (bot check; not reverified)",
+        "url": "https://www.codabench.org/competitions/15955/",
+        "type": "platform",
+        "lastCheckedISO": null
       }
     ],
     "phases": [
@@ -755,7 +777,7 @@ window.CHALLENGES = [
     "venue": "MICCAI 2026",
     "platform": "grand-challenge.org",
     "url": "https://odin2026.grand-challenge.org/",
-    "statusNote": "ToothFairy4 and Bite2Text debugging and final-test submissions closed 17 Aug 2026; results follow 15 Sep.",
+    "statusNote": "ToothFairy4 and Bite2Text debugging and final-test submissions closed 17 Aug 2026; the organizer dates page lists results for 15 Sep. No new round is confirmed.",
     "dataAvailable": "public",
     "taskType": [
       "report-generation"
@@ -775,21 +797,21 @@ window.CHALLENGES = [
     "prizeType": "cash",
     "venueFamily": "MICCAI",
     "venueType": "conference",
-    "lastVerifiedISO": "2026-08-15",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "ODIN official page",
         "url": "https://odin2026.grand-challenge.org/",
         "type": "platform",
-        "lastCheckedISO": "2026-08-15"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "organizer",
         "label": "ODIN 2026 dates",
         "url": "https://odin-workshops.org/2026/dates/",
         "type": "organizer",
-        "lastCheckedISO": "2026-08-15"
+        "lastCheckedISO": "2026-11-11"
       }
     ],
     "phases": [
@@ -889,21 +911,21 @@ window.CHALLENGES = [
     "prizeType": "none",
     "venueFamily": "MICCAI",
     "venueType": "conference",
-    "lastVerifiedISO": "2026-10-25",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "autoPET V official page",
         "url": "https://autopet-v.grand-challenge.org/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "timeline",
         "label": "autoPET V timeline",
         "url": "https://autopet-v.grand-challenge.org/timeline/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       }
     ],
     "phases": [
@@ -983,14 +1005,14 @@ window.CHALLENGES = [
     "prizeType": "none",
     "venueFamily": "MICCAI",
     "venueType": "conference",
-    "lastVerifiedISO": "2026-10-25",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "ISLES'26 official page",
         "url": "https://isles-26.grand-challenge.org/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "dataset",
@@ -1046,14 +1068,14 @@ window.CHALLENGES = [
     "prizeType": "cash",
     "venueFamily": "MICCAI",
     "venueType": "conference",
-    "lastVerifiedISO": "2026-07-31",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "AIMS-TBI26 official page",
         "url": "https://aims-tbi26.grand-challenge.org/",
         "type": "platform",
-        "lastCheckedISO": "2026-07-31"
+        "lastCheckedISO": "2026-11-11"
       }
     ],
     "phases": [
@@ -1134,21 +1156,21 @@ window.CHALLENGES = [
     "prizeType": "none",
     "venueFamily": "MICCAI",
     "venueType": "conference",
-    "lastVerifiedISO": "2026-10-25",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "ATM26 official page",
         "url": "https://atm26.grand-challenge.org/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "timeline",
         "label": "ATM26 timeline and reopening",
         "url": "https://atm26.grand-challenge.org/timeline/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "post-challenge",
@@ -1253,21 +1275,21 @@ window.CHALLENGES = [
     "prizeType": "none",
     "venueFamily": "MICCAI",
     "venueType": "conference",
-    "lastVerifiedISO": "2026-10-25",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "HEADLINE26 official page",
         "url": "https://headline26.grand-challenge.org/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "submission",
         "label": "HEADLINE organizer submission status",
         "url": "https://headline.ccibonn.ai/submission/",
         "type": "organizer",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       }
     ],
     "phases": [
@@ -1315,14 +1337,14 @@ window.CHALLENGES = [
     "prizeType": "none",
     "venueFamily": "Standalone",
     "venueType": "platform",
-    "lastVerifiedISO": "2026-10-25",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "BEETLE official page",
         "url": "https://beetle.grand-challenge.org/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "dataset",
@@ -1377,14 +1399,14 @@ window.CHALLENGES = [
     "prizeType": "cash",
     "venueFamily": "MICCAI",
     "venueType": "conference",
-    "lastVerifiedISO": "2026-07-31",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "REG² official page",
         "url": "https://reg2026.grand-challenge.org/",
         "type": "platform",
-        "lastCheckedISO": "2026-07-31"
+        "lastCheckedISO": "2026-11-11"
       }
     ],
     "phases": [
@@ -1486,9 +1508,9 @@ window.CHALLENGES = [
     "shortName": "CXR-LT",
     "venue": "ISBI 2026",
     "platform": "Codabench",
-    "url": "https://cxr-lt.github.io/CXR-LT-2026/",
-    "statusNote": "The 2026 competition closed 3 Feb 2026; final leaderboards and results are published.",
-    "dataAvailable": "public",
+    "url": "https://rad-lt.github.io/CXR-LT-2026/",
+    "statusNote": "Final testing closed 3 Feb 2026; the organizer page has moved. Phase-opening dates conflict between the overview and key-dates table, so the test opening is left unconfirmed. Challenge labels were restricted to competition use and had to be deleted after the 11 Apr event; PadChest image access has separate terms.",
+    "dataAvailable": "registration-closed",
     "taskType": [
       "classification"
     ],
@@ -1497,22 +1519,22 @@ window.CHALLENGES = [
     ],
     "anatomy": "chest",
     "dimensionality": "2D",
-    "numCases": "~145,000 chest X-rays (PadChest + NIH external test)",
+    "numCases": "Organizer advertises 160,000+ chest X-rays; 30 training labels and 6 unseen labels",
     "datasetSizeGB": null,
     "scale": "large",
     "prizes": "None stated",
-    "overview": "Multi-label, long-tailed and zero-shot classification of thoracic diseases on ~145k chest X-rays, including generalization to rare unseen classes.",
+    "overview": "Long-tailed multi-label and zero-shot classification of thoracic findings in PadChest chest X-rays, including generalization to six unseen disease labels.",
     "prizeType": "none",
     "venueFamily": "ISBI",
     "venueType": "conference",
-    "lastVerifiedISO": "2026-07-23",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
-        "label": "CXR-LT official page",
-        "url": "https://cxr-lt.github.io/CXR-LT-2026/",
-        "type": "platform",
-        "lastCheckedISO": "2026-07-23"
+        "label": "CXR-LT 2026 organizer page at its current address",
+        "url": "https://rad-lt.github.io/CXR-LT-2026/",
+        "type": "organizer",
+        "lastCheckedISO": "2026-11-11"
       }
     ],
     "phases": [
@@ -1536,7 +1558,7 @@ window.CHALLENGES = [
         "id": "test",
         "type": "test",
         "label": "Test phase",
-        "startISO": "2026-01-13",
+        "startISO": null,
         "endISO": "2026-02-03",
         "startEstimated": false,
         "endEstimated": false,
@@ -1608,14 +1630,14 @@ window.CHALLENGES = [
     "prizeType": "none",
     "venueFamily": "ISBI",
     "venueType": "conference",
-    "lastVerifiedISO": "2026-07-31",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "LCR-MPI official page",
         "url": "https://www.mpilab.net/LCR-MPI-Challenge/",
         "type": "organizer",
-        "lastCheckedISO": "2026-07-31"
+        "lastCheckedISO": "2026-11-11"
       }
     ],
     "phases": [
@@ -1664,14 +1686,14 @@ window.CHALLENGES = [
     "prizeType": "cash",
     "venueFamily": "ISBI",
     "venueType": "conference",
-    "lastVerifiedISO": "2026-07-31",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "RIVA official page",
         "url": "https://lia-ditella.github.io/rivachallenge/",
         "type": "platform",
-        "lastCheckedISO": "2026-07-31"
+        "lastCheckedISO": "2026-11-11"
       }
     ],
     "phases": [
@@ -1719,14 +1741,14 @@ window.CHALLENGES = [
     "prizeType": "cash",
     "venueFamily": "ISBI",
     "venueType": "conference",
-    "lastVerifiedISO": "2026-07-31",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "WBCBench official page",
         "url": "https://xudong-ma.github.io/WBCBench2026-Robust-White-Blood-Cell-Classification/",
         "type": "platform",
-        "lastCheckedISO": "2026-07-31"
+        "lastCheckedISO": "2026-11-11"
       }
     ],
     "phases": [
@@ -1770,10 +1792,10 @@ window.CHALLENGES = [
     "name": "EndoUC — Ulcerative Colitis Grading in Endoscopy",
     "shortName": "EndoUC",
     "venue": "ISBI 2026",
-    "platform": "Self-hosted",
-    "url": "https://endouc-cv.github.io/",
-    "statusNote": "ISBI 2026 challenge; dataset released under CC BY-SA 4.0.",
-    "dataAvailable": "public",
+    "platform": "Synapse",
+    "url": "https://endouc.github.io/EndoUC-CV.github.io/",
+    "statusNote": "Completed at ISBI 2026 (8–11 Apr); the organizer publishes final-test results. Its January results entry contains a year typo, so the exact participant cutoff is left unconfirmed. Data access requires Synapse registration and a signed challenge agreement.",
+    "dataAvailable": "on-registration",
     "taskType": [
       "classification",
       "report-generation"
@@ -1787,30 +1809,62 @@ window.CHALLENGES = [
     "datasetSizeGB": null,
     "scale": "medium",
     "prizes": "None stated",
-    "overview": "Automated ulcerative-colitis severity scoring (Mayo Endoscopic Score, UCEIS) plus clinical image captioning from a multimodal colonoscopy dataset.",
+    "overview": "Mayo Endoscopic Score classification, image captioning and unseen-center generalization for ulcerative-colitis colonoscopy images.",
     "prizeType": "none",
     "venueFamily": "ISBI",
     "venueType": "conference",
-    "lastVerifiedISO": "2026-07-23",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
-        "label": "EndoUC official page",
-        "url": "https://endouc-cv.github.io/",
+        "label": "EndoUC organizer page at its current address",
+        "url": "https://endouc.github.io/EndoUC-CV.github.io/",
         "type": "organizer",
-        "lastCheckedISO": "2026-07-23"
+        "lastCheckedISO": "2026-11-11"
       }
     ],
     "phases": [
       {
         "id": "development",
         "type": "development",
-        "label": "Challenge competition",
-        "startISO": "2026-01-01",
-        "endISO": "2026-04-08",
-        "startEstimated": true,
+        "label": "Challenge participation (completed; final cutoff unconfirmed)",
+        "startISO": "2025-11-20",
+        "endISO": null,
+        "startEstimated": false,
         "endEstimated": false,
         "participation": true,
+        "acceptingNewTeams": false,
+        "rolling": false,
+        "state": "completed",
+        "sourceIds": [
+          "official"
+        ]
+      },
+      {
+        "id": "paper",
+        "type": "paper",
+        "label": "Challenge paper submission",
+        "startISO": null,
+        "endISO": "2026-02-26",
+        "startEstimated": false,
+        "endEstimated": false,
+        "participation": false,
+        "acceptingNewTeams": false,
+        "rolling": false,
+        "state": "completed",
+        "sourceIds": [
+          "official"
+        ]
+      },
+      {
+        "id": "event",
+        "type": "event",
+        "label": "ISBI conference and winners announcement",
+        "startISO": "2026-04-08",
+        "endISO": "2026-04-11",
+        "startEstimated": false,
+        "endEstimated": false,
+        "participation": false,
         "acceptingNewTeams": false,
         "rolling": false,
         "state": "completed",
@@ -1828,7 +1882,7 @@ window.CHALLENGES = [
     "venue": "ISBI 2026",
     "platform": "Self-hosted",
     "url": "https://biomedicalimaging.org/2026/challenges/",
-    "statusNote": "ISBI 2026 challenge; exact dates unconfirmed — presumed concluded around April 2026.",
+    "statusNote": "Historical ISBI 2026 challenge listing. Exact participant deadlines and any current submission round remain unconfirmed; the 11 Apr conference session is recorded separately and is not a competition cutoff.",
     "dataAvailable": "unknown",
     "taskType": [
       "segmentation",
@@ -1854,19 +1908,35 @@ window.CHALLENGES = [
         "label": "CSV official page",
         "url": "https://biomedicalimaging.org/2026/challenges/",
         "type": "organizer",
-        "lastCheckedISO": "2026-07-31"
+        "lastCheckedISO": "2026-11-11"
       }
     ],
     "phases": [
       {
         "id": "development",
         "type": "development",
-        "label": "Challenge competition",
-        "startISO": "2026-01-01",
-        "endISO": "2026-04-08",
-        "startEstimated": true,
-        "endEstimated": true,
+        "label": "Historical challenge (participant dates unconfirmed)",
+        "startISO": null,
+        "endISO": null,
+        "startEstimated": false,
+        "endEstimated": false,
         "participation": true,
+        "acceptingNewTeams": false,
+        "rolling": false,
+        "state": "completed",
+        "sourceIds": [
+          "official"
+        ]
+      },
+      {
+        "id": "event",
+        "type": "event",
+        "label": "ISBI challenge session",
+        "startISO": "2026-04-11",
+        "endISO": null,
+        "startEstimated": false,
+        "endEstimated": false,
+        "participation": false,
         "acceptingNewTeams": false,
         "rolling": false,
         "state": "completed",
@@ -1905,7 +1975,7 @@ window.CHALLENGES = [
     "prizeType": "cash",
     "venueFamily": "RSNA",
     "venueType": "conference",
-    "lastVerifiedISO": "2026-07-31",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
@@ -1919,7 +1989,7 @@ window.CHALLENGES = [
         "label": "RSNA AI Challenge results page",
         "url": "https://www.rsna.org/artificial-intelligence/ai-image-challenge/intracranial-aneurysm-detection-ai-challenge",
         "type": "organizer",
-        "lastCheckedISO": "2026-07-31"
+        "lastCheckedISO": "2026-11-11"
       }
     ],
     "phases": [
@@ -1969,14 +2039,14 @@ window.CHALLENGES = [
     "prizeType": "cash",
     "venueFamily": "RSNA",
     "venueType": "conference",
-    "lastVerifiedISO": "2026-10-25",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "RSNA Knee MRI official page",
         "url": "https://www.rsna.org/artificial-intelligence/ai-image-challenge/knee-mri-ai-challenge",
         "type": "organizer",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "platform",
@@ -2057,14 +2127,14 @@ window.CHALLENGES = [
     "prizeType": "cash",
     "venueFamily": "Standalone",
     "venueType": "platform",
-    "lastVerifiedISO": "2026-07-31",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "PANORAMA official page",
         "url": "https://panorama.grand-challenge.org/",
         "type": "platform",
-        "lastCheckedISO": "2026-07-31"
+        "lastCheckedISO": "2026-11-11"
       }
     ],
     "phases": [
@@ -2246,21 +2316,21 @@ window.CHALLENGES = [
     "prizeType": "none",
     "venueFamily": "MICCAI",
     "venueType": "conference",
-    "lastVerifiedISO": "2026-10-25",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "SELMA3D 2026 official page",
         "url": "https://selma3d2026.grand-challenge.org/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "timeline",
         "label": "SELMA3D 2026 timeline",
         "url": "https://selma3d2026.grand-challenge.org/timeline/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       }
     ],
     "phases": [
@@ -2356,14 +2426,14 @@ window.CHALLENGES = [
     "prizeType": "recognition",
     "venueFamily": "Standalone",
     "venueType": "conference",
-    "lastVerifiedISO": "2026-07-31",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "AAPM Grace Challenge official page",
         "url": "https://www.aapm.org/GrandChallenge/Grace/Default.asp",
         "type": "platform",
-        "lastCheckedISO": "2026-07-31"
+        "lastCheckedISO": "2026-11-11"
       }
     ],
     "phases": [
@@ -2444,14 +2514,14 @@ window.CHALLENGES = [
     "prizeType": "none",
     "venueFamily": "MICCAI",
     "venueType": "workshop",
-    "lastVerifiedISO": "2026-08-15",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "SynthOCT official page",
         "url": "https://synthoct.com/",
         "type": "platform",
-        "lastCheckedISO": "2026-08-15"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "dataset",
@@ -2520,7 +2590,7 @@ window.CHALLENGES = [
     "venue": "MICCAI 2026 · EndoVis",
     "platform": "grand-challenge.org",
     "url": "https://rare26.grand-challenge.org/",
-    "statusNote": "Registration and open-development algorithm submissions are active through 31 Aug; closed testing follows 1–7 Sep.",
+    "statusNote": "Open development closed 31 Aug and closed testing ended 7 Sep 2026 (UTC). The final report was due 14 Sep and results were presented at the 27 Sep EndoVis event; no new submission round is confirmed.",
     "dataAvailable": "on-registration",
     "taskType": [
       "classification"
@@ -2538,21 +2608,28 @@ window.CHALLENGES = [
     "prizeType": "cash",
     "venueFamily": "MICCAI",
     "venueType": "workshop",
-    "lastVerifiedISO": "2026-07-31",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "RARE26 official page",
         "url": "https://rare26.grand-challenge.org/",
         "type": "platform",
-        "lastCheckedISO": "2026-07-31"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "awards",
         "label": "RARE26 organizer prizes",
         "url": "https://rare26.grand-challenge.org/",
         "type": "organizer",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
+      },
+      {
+        "id": "timeline",
+        "label": "RARE26 completed phase schedule",
+        "url": "https://rare26.grand-challenge.org/timeline/",
+        "type": "platform",
+        "lastCheckedISO": "2026-11-11"
       }
     ],
     "phases": [
@@ -2569,7 +2646,8 @@ window.CHALLENGES = [
         "rolling": false,
         "state": "active",
         "sourceIds": [
-          "official"
+          "official",
+          "timeline"
         ]
       },
       {
@@ -2585,7 +2663,8 @@ window.CHALLENGES = [
         "rolling": false,
         "state": "upcoming",
         "sourceIds": [
-          "official"
+          "official",
+          "timeline"
         ]
       },
       {
@@ -2630,7 +2709,7 @@ window.CHALLENGES = [
     "venue": "MICCAI 2026 · EndoVis",
     "platform": "Synapse",
     "url": "https://imed-challenge.github.io/",
-    "statusNote": "Public validation remains open; team registration closed 15 Aug and the final Docker submission is due 1 Sep.",
+    "statusNote": "Team registration closed 15 Aug and final Docker submissions closed 1 Sep 2026. Methods reports were due 8 Sep and Challenge Day was 27 Sep; the old validation-opening text does not confirm reopened submissions.",
     "dataAvailable": "on-registration",
     "taskType": [
       "registration",
@@ -2649,14 +2728,14 @@ window.CHALLENGES = [
     "prizeType": "none",
     "venueFamily": "MICCAI",
     "venueType": "workshop",
-    "lastVerifiedISO": "2026-07-31",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "iMED2026 official page",
         "url": "https://imed-challenge.github.io/",
         "type": "platform",
-        "lastCheckedISO": "2026-07-31"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "dataset",
@@ -2784,14 +2863,14 @@ window.CHALLENGES = [
     "prizeType": "cash",
     "venueFamily": "MICCAI",
     "venueType": "conference",
-    "lastVerifiedISO": "2026-08-15",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "TREAT-MMTB official page",
         "url": "https://treat-mmtb.mi2rl.co/",
         "type": "organizer",
-        "lastCheckedISO": "2026-08-15"
+        "lastCheckedISO": "2026-11-11"
       }
     ],
     "phases": [
@@ -2905,14 +2984,14 @@ window.CHALLENGES = [
     "prizeType": "cash",
     "venueFamily": "MICCAI",
     "venueType": "conference",
-    "lastVerifiedISO": "2026-07-31",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "BIC-MAC official page",
         "url": "https://bic-mac-challenge.github.io/",
         "type": "platform",
-        "lastCheckedISO": "2026-07-31"
+        "lastCheckedISO": "2026-11-11"
       }
     ],
     "phases": [
@@ -3006,7 +3085,7 @@ window.CHALLENGES = [
     "venue": "MICCAI 2026",
     "platform": "ORena / Grand Challenge",
     "url": "https://or-arena.org/save-focus/",
-    "statusNote": "Registration and a public pre-evaluation leaderboard are active; registration/pre-evaluation close 1 Sep and final Docker submissions are due 8 Sep.",
+    "statusNote": "The organizer publishes the completed challenge results and reports that $60,000 was awarded across three tracks. Registration/pre-evaluation closed 1 Sep and final Docker submissions were due 8 Sep 2026; no new round is confirmed.",
     "dataAvailable": "on-registration",
     "taskType": [
       "classification",
@@ -3025,14 +3104,14 @@ window.CHALLENGES = [
     "prizeType": "cash",
     "venueFamily": "MICCAI",
     "venueType": "conference",
-    "lastVerifiedISO": "2026-07-31",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
-        "label": "ORena SAVE FOCUS official page",
-        "url": "https://orena-focus-challenge.org/",
-        "type": "platform",
-        "lastCheckedISO": "2026-07-31"
+        "label": "ORena SAVE FOCUS results and participation information",
+        "url": "https://or-arena.org/save-focus/",
+        "type": "organizer",
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "dataset",
@@ -3138,14 +3217,14 @@ window.CHALLENGES = [
     "prizeType": "none",
     "venueFamily": "MICCAI",
     "venueType": "conference",
-    "lastVerifiedISO": "2026-10-25",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "TopAneu official page",
         "url": "https://topaneu-26.grand-challenge.org/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       }
     ],
     "phases": [
@@ -3326,7 +3405,7 @@ window.CHALLENGES = [
     "venue": "MICCAI 2026",
     "platform": "Self-hosted / Synapse",
     "url": "https://mrixfields.chihucloud.com/2026/",
-    "statusNote": "Registration and testing are open; registration and Docker submissions close 10 Sep 2026.",
+    "statusNote": "Registration and Docker submissions closed 10 Sep 2026. The organizer scheduled final results for 1 Oct at MICCAI; no post-challenge submission phase is confirmed.",
     "dataAvailable": "on-registration",
     "taskType": [
       "reconstruction",
@@ -3345,14 +3424,14 @@ window.CHALLENGES = [
     "prizeType": "cash",
     "venueFamily": "MICCAI",
     "venueType": "conference",
-    "lastVerifiedISO": "2026-07-31",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "MRIxFields 2026 official page",
         "url": "https://mrixfields.chihucloud.com/2026/",
         "type": "organizer",
-        "lastCheckedISO": "2026-07-31"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "registry",
@@ -3441,21 +3520,21 @@ window.CHALLENGES = [
     "prizeType": "none",
     "venueFamily": "MICCAI",
     "venueType": "workshop",
-    "lastVerifiedISO": "2026-07-31",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "EchoRisk official page",
         "url": "https://echorisk-miccai.github.io/",
         "type": "organizer",
-        "lastCheckedISO": "2026-07-31"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "submission",
         "label": "EchoRisk Docker submission guide",
         "url": "https://echorisk-miccai.github.io/submission-guide.html",
         "type": "platform",
-        "lastCheckedISO": "2026-07-31"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "dataset",
@@ -3469,7 +3548,7 @@ window.CHALLENGES = [
         "label": "EchoRisk registration closed; no new data-access requests",
         "url": "https://echorisk-miccai.github.io/rules.html",
         "type": "organizer",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       }
     ],
     "phases": [
@@ -3552,21 +3631,21 @@ window.CHALLENGES = [
     "prizeType": "cash",
     "venueFamily": "MICCAI",
     "venueType": "conference",
-    "lastVerifiedISO": "2026-10-25",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "DoseRAD official challenge page",
         "url": "https://doserad2026.grand-challenge.org/timeline-and-rules/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "platform-status",
         "label": "Grand Challenge current challenge index",
         "url": "https://grand-challenge.org/challenges/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "dataset",
@@ -3685,14 +3764,14 @@ window.CHALLENGES = [
     "prizeType": "none",
     "venueFamily": "MICCAI",
     "venueType": "conference",
-    "lastVerifiedISO": "2026-10-25",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "ReXGrounding official challenge page",
         "url": "https://rexrank.ai/ReXGroundingCT/challenge.html",
         "type": "platform",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "registry",
@@ -3777,7 +3856,7 @@ window.CHALLENGES = [
     "venue": "MICCAI 2026 · Deep-Breath workshop",
     "platform": "grand-challenge.org",
     "url": "https://mamasynth.grand-challenge.org/",
-    "statusNote": "Final testing closed 10 Jul 2026; the official results date was 1 Aug and winners are scheduled for 27 Sep.",
+    "statusNote": "Final testing closed 10 Jul 2026. The revised organizer timeline lists official results for 2 Aug and the winners event for 27 Sep; no reopened submission phase is confirmed.",
     "dataAvailable": "on-registration",
     "taskType": [
       "image translation",
@@ -3796,21 +3875,21 @@ window.CHALLENGES = [
     "prizeType": "cash",
     "venueFamily": "MICCAI",
     "venueType": "workshop",
-    "lastVerifiedISO": "2026-07-31",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "MAMA-Synth official organizer page",
         "url": "https://www.ub.edu/mama-synth/mama-synth.html",
         "type": "organizer",
-        "lastCheckedISO": "2026-07-31"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "platform",
         "label": "MAMA-Synth Grand Challenge timeline",
         "url": "https://mamasynth.grand-challenge.org/timeline/",
         "type": "platform",
-        "lastCheckedISO": "2026-07-31"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "dataset",
@@ -3883,7 +3962,7 @@ window.CHALLENGES = [
         "id": "results",
         "type": "results",
         "label": "Official results release",
-        "startISO": "2026-08-01",
+        "startISO": "2026-08-02",
         "endISO": null,
         "startEstimated": false,
         "endEstimated": false,
@@ -3942,21 +4021,21 @@ window.CHALLENGES = [
     "prizeType": "none",
     "venueFamily": "ISBI",
     "venueType": "conference",
-    "lastVerifiedISO": "2026-10-25",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "ISBI 2026 official challenge listing",
         "url": "https://biomedicalimaging.org/2026/challenges/",
         "type": "organizer",
-        "lastCheckedISO": "2026-07-31"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "organizer-timeline",
         "label": "FETUS2026 exact phase schedule (UTC)",
         "url": "https://cola-shao.github.io/timeline/",
         "type": "organizer",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "dataset",
@@ -4091,21 +4170,21 @@ window.CHALLENGES = [
     "prizeType": "none",
     "venueFamily": "Standalone",
     "venueType": "platform",
-    "lastVerifiedISO": "2026-10-25",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "CLEAR-EC official page",
         "url": "https://clear-ec.grand-challenge.org/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "phase-status",
         "label": "Grand Challenge active Phase II listing",
         "url": "https://grand-challenge.org/challenges/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       }
     ],
     "phases": [
@@ -4283,14 +4362,14 @@ window.CHALLENGES = [
     "prizeType": "none",
     "venueFamily": "MICCAI",
     "venueType": "conference",
-    "lastVerifiedISO": "2026-10-25",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "UUSIVC2026 official page",
         "url": "https://uusivc2026-sudo.github.io/uusivc2026.github.io/",
         "type": "organizer",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "platform",
@@ -4376,8 +4455,8 @@ window.CHALLENGES = [
     "shortName": "AMPLIFAI",
     "venue": "MICCAI 2026",
     "platform": "Codabench",
-    "url": "https://www.codabench.org/competitions/14290/",
-    "statusNote": "The test phase is active; team registration closes 1 Sep and final submissions close 15 Sep 2026.",
+    "url": "https://um-ihc-ca2i.github.io/amplifai-challenge/",
+    "statusNote": "The organizer confirms that the AMPLIFAI Challenge has concluded and publishes the winning teams. The original registration and testing deadlines were 1 Sep and 15 Sep 2026; no new round is confirmed.",
     "dataAvailable": "public",
     "taskType": [
       "classification"
@@ -4395,7 +4474,7 @@ window.CHALLENGES = [
     "prizeType": "cash",
     "venueFamily": "MICCAI",
     "venueType": "conference",
-    "lastVerifiedISO": "2026-08-15",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "platform",
@@ -4409,7 +4488,7 @@ window.CHALLENGES = [
         "label": "AMPLIFAI official site",
         "url": "https://um-ihc-ca2i.github.io/amplifai-challenge/",
         "type": "organizer",
-        "lastCheckedISO": "2026-08-15"
+        "lastCheckedISO": "2026-11-11"
       }
     ],
     "phases": [
@@ -4426,7 +4505,6 @@ window.CHALLENGES = [
         "rolling": false,
         "state": "active",
         "sourceIds": [
-          "platform",
           "organizer"
         ]
       },
@@ -4443,7 +4521,7 @@ window.CHALLENGES = [
         "rolling": false,
         "state": "completed",
         "sourceIds": [
-          "platform"
+          "organizer"
         ]
       },
       {
@@ -4459,7 +4537,6 @@ window.CHALLENGES = [
         "rolling": false,
         "state": "active",
         "sourceIds": [
-          "platform",
           "organizer"
         ]
       },
@@ -4509,14 +4586,14 @@ window.CHALLENGES = [
     "prizeType": "recognition",
     "venueFamily": "MICCAI",
     "venueType": "conference",
-    "lastVerifiedISO": "2026-08-15",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "CATHACTION official page",
         "url": "https://endomiccai.github.io/cathation/",
         "type": "organizer",
-        "lastCheckedISO": "2026-08-15"
+        "lastCheckedISO": "2026-11-11"
       }
     ],
     "phases": [
@@ -4578,7 +4655,7 @@ window.CHALLENGES = [
     "venue": "MICCAI 2026",
     "platform": "grand-challenge.org",
     "url": "https://chimera-agent.grand-challenge.org/",
-    "statusNote": "Round 1 submissions closed 14 Sep 2026 at 12:00 CEST. Organizers announce Round 2 for November 2026, with the exact deadline and evaluation procedure still TBA.",
+    "statusNote": "Round 1 closed 14 Sep 2026. The new Phase 2 page announces revised training data on 2 Nov, validation from 15 Nov and validation/test submissions due 15 Dec; all Phase 2 dates are explicitly provisional. Current new-team admission and gated data access remain unconfirmed; provisional dates are not exported as exact deadlines.",
     "dataAvailable": "on-registration",
     "taskType": [
       "classification",
@@ -4600,35 +4677,42 @@ window.CHALLENGES = [
     "prizeType": "cash",
     "venueFamily": "MICCAI",
     "venueType": "conference",
-    "lastVerifiedISO": "2026-10-25",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "CHIMERA-Agent official page",
         "url": "https://chimera-agent.grand-challenge.org/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "timeline",
         "label": "CHIMERA-Agent timeline and rules",
         "url": "https://chimera-agent.grand-challenge.org/challenge-timeline/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "awards",
         "label": "CHIMERA-Agent submission rounds and awards",
         "url": "https://chimera-agent.grand-challenge.org/awards/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "dataset",
         "label": "CHIMERA-Agent case counts, embeddings and task-specific labels",
         "url": "https://chimera-agent.grand-challenge.org/data-sources-and-imaging/",
         "type": "dataset",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
+      },
+      {
+        "id": "phase-2",
+        "label": "CHIMERA-Agent Phase 2 rules and provisional schedule",
+        "url": "https://chimera-agent.grand-challenge.org/chimera-agent-phase-2/",
+        "type": "platform",
+        "lastCheckedISO": "2026-11-11"
       }
     ],
     "phases": [
@@ -4685,17 +4769,49 @@ window.CHALLENGES = [
       {
         "id": "round-2",
         "type": "final-submission",
-        "label": "Round 2 (November 2026; exact dates TBA)",
+        "label": "Phase 2 final submission (provisional)",
         "startISO": null,
-        "endISO": null,
+        "endISO": "2026-12-15",
         "startEstimated": false,
-        "endEstimated": false,
+        "endEstimated": true,
         "participation": true,
         "acceptingNewTeams": false,
         "rolling": false,
         "state": "upcoming",
         "sourceIds": [
-          "awards"
+          "phase-2"
+        ]
+      },
+      {
+        "id": "validation-2",
+        "type": "validation",
+        "label": "Phase 2 validation (provisional)",
+        "startISO": "2026-11-15",
+        "endISO": "2026-12-15",
+        "startEstimated": true,
+        "endEstimated": true,
+        "participation": true,
+        "acceptingNewTeams": false,
+        "rolling": false,
+        "state": "upcoming",
+        "sourceIds": [
+          "phase-2"
+        ]
+      },
+      {
+        "id": "data-2",
+        "type": "data-release",
+        "label": "Phase 2 training data (announced; gated access)",
+        "startISO": "2026-11-02",
+        "endISO": null,
+        "startEstimated": false,
+        "endEstimated": false,
+        "participation": false,
+        "acceptingNewTeams": false,
+        "rolling": false,
+        "state": "completed",
+        "sourceIds": [
+          "phase-2"
         ]
       }
     ]
@@ -4796,7 +4912,7 @@ window.CHALLENGES = [
     "venue": "MICCAI 2026 · EndoVis",
     "platform": "grand-challenge.org",
     "url": "https://surgvu26.grand-challenge.org/",
-    "statusNote": "New-team registration closed 15 Aug; preliminary testing runs through 2 Sep and final testing runs 21 Aug–6 Sep 2026.",
+    "statusNote": "Registration closed 15 Aug, preliminary testing ended 2 Sep, and final testing closed 6 Sep 2026. Methodology reports were due 13 Sep and Challenge Day was 27 Sep; no new round is confirmed.",
     "dataAvailable": "on-registration",
     "taskType": [
       "detection",
@@ -4816,21 +4932,21 @@ window.CHALLENGES = [
     "prizeType": "cash",
     "venueFamily": "MICCAI",
     "venueType": "workshop",
-    "lastVerifiedISO": "2026-08-15",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "SurgVU26 official page",
         "url": "https://surgvu26.grand-challenge.org/",
         "type": "platform",
-        "lastCheckedISO": "2026-08-15"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "dates",
         "label": "SurgVU26 important dates",
         "url": "https://surgvu26.grand-challenge.org/important-dates/",
         "type": "platform",
-        "lastCheckedISO": "2026-08-15"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "dataset",
@@ -4967,21 +5083,21 @@ window.CHALLENGES = [
     "prizeType": "cash",
     "venueFamily": "MIDL",
     "venueType": "conference",
-    "lastVerifiedISO": "2026-10-25",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "COBRA2026 official page",
         "url": "https://cobra2026.grand-challenge.org/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "timeline",
         "label": "COBRA2026 timetable and rules",
         "url": "https://cobra2026.grand-challenge.org/timetablerules/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       }
     ],
     "phases": [
@@ -5095,14 +5211,14 @@ window.CHALLENGES = [
     "prizeType": "none",
     "venueFamily": "Standalone",
     "venueType": "platform",
-    "lastVerifiedISO": "2026-10-25",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "DALPHIN official benchmark",
         "url": "https://dalphin.grand-challenge.org/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "dataset",
@@ -5158,35 +5274,35 @@ window.CHALLENGES = [
     "prizeType": "recognition",
     "venueFamily": "Standalone",
     "venueType": "platform",
-    "lastVerifiedISO": "2026-10-25",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "Light My Cells 2 official page",
         "url": "https://lightmycells2.grand-challenge.org/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "timeline",
         "label": "Light My Cells 2 timeline",
         "url": "https://lightmycells2.grand-challenge.org/timeline/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "registration",
         "label": "France BioImaging registration announcement",
         "url": "https://www.eurobioimaging.eu/news/france-bioimagings-light-my-cells-2-challenge/",
         "type": "organizer",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "dataset",
         "label": "France-BioImaging: 76 studies, 150,000+ images, validation dates",
         "url": "https://france-bioimaging.org/fbi-special-events/france-bioimaging-light-my-cells-2-challenge-is-open/",
         "type": "organizer",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "awards",
@@ -5200,7 +5316,7 @@ window.CHALLENGES = [
         "label": "Light My Cells 2 licence and external-model policy",
         "url": "https://lightmycells2.grand-challenge.org/rules-and-policies/",
         "type": "organizer",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       }
     ],
     "phases": [
@@ -5300,14 +5416,14 @@ window.CHALLENGES = [
     "prizeType": "recognition",
     "venueFamily": "MICCAI",
     "venueType": "conference",
-    "lastVerifiedISO": "2026-10-25",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "Registered organizer design (planned schedule)",
         "url": "https://zenodo.org/records/19852083",
         "type": "organizer",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "registry",
@@ -5315,6 +5431,13 @@ window.CHALLENGES = [
         "url": "https://miccai.org/sig/sig-challenges/",
         "type": "registry",
         "lastCheckedISO": "2026-10-25"
+      },
+      {
+        "id": "design",
+        "label": "Registered challenge design with planned 2027 schedule",
+        "url": "https://zenodo.org/records/19852083/files/334-The_Federated_Tumor_Segmentation_Challenge_2027_2026-04-22T16-50-53.pdf?download=1",
+        "type": "organizer",
+        "lastCheckedISO": "2026-11-11"
       }
     ],
     "phases": [
@@ -5331,7 +5454,8 @@ window.CHALLENGES = [
         "rolling": false,
         "state": "upcoming",
         "sourceIds": [
-          "official"
+          "official",
+          "design"
         ]
       },
       {
@@ -5347,7 +5471,8 @@ window.CHALLENGES = [
         "rolling": false,
         "state": "upcoming",
         "sourceIds": [
-          "official"
+          "official",
+          "design"
         ]
       },
       {
@@ -5363,7 +5488,8 @@ window.CHALLENGES = [
         "rolling": false,
         "state": "upcoming",
         "sourceIds": [
-          "official"
+          "official",
+          "design"
         ]
       }
     ]
@@ -5395,14 +5521,14 @@ window.CHALLENGES = [
     "prizeType": "recognition",
     "venueFamily": "MICCAI",
     "venueType": "conference",
-    "lastVerifiedISO": "2026-10-25",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "Registered organizer design (planned schedule)",
         "url": "https://zenodo.org/records/19849408",
         "type": "organizer",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "registry",
@@ -5410,6 +5536,13 @@ window.CHALLENGES = [
         "url": "https://miccai.org/sig/sig-challenges/",
         "type": "registry",
         "lastCheckedISO": "2026-10-25"
+      },
+      {
+        "id": "design",
+        "label": "Registered challenge design with planned 2027 schedule",
+        "url": "https://zenodo.org/records/19849408/files/336-TriALS-Report_Triphasic-Aided_Non-Contrast_Abdominal_3D_Multi-Modal_Report_Generation_2026-04-22T16-51-25.pdf?download=1",
+        "type": "organizer",
+        "lastCheckedISO": "2026-11-11"
       }
     ],
     "phases": [
@@ -5426,7 +5559,8 @@ window.CHALLENGES = [
         "rolling": false,
         "state": "upcoming",
         "sourceIds": [
-          "official"
+          "official",
+          "design"
         ]
       },
       {
@@ -5442,7 +5576,8 @@ window.CHALLENGES = [
         "rolling": false,
         "state": "upcoming",
         "sourceIds": [
-          "official"
+          "official",
+          "design"
         ]
       },
       {
@@ -5458,7 +5593,8 @@ window.CHALLENGES = [
         "rolling": false,
         "state": "upcoming",
         "sourceIds": [
-          "official"
+          "official",
+          "design"
         ]
       },
       {
@@ -5474,7 +5610,8 @@ window.CHALLENGES = [
         "rolling": false,
         "state": "upcoming",
         "sourceIds": [
-          "official"
+          "official",
+          "design"
         ]
       },
       {
@@ -5490,7 +5627,8 @@ window.CHALLENGES = [
         "rolling": false,
         "state": "upcoming",
         "sourceIds": [
-          "official"
+          "official",
+          "design"
         ]
       }
     ]
@@ -5503,7 +5641,7 @@ window.CHALLENGES = [
     "venue": "MICCAI 2026",
     "platform": "Grand Challenge (planned)",
     "url": "https://big-radboudumc.github.io/",
-    "statusNote": "Organizer now publishes preliminary development 2–16 Nov, validation 16 Nov–6 Dec and final submission 6 Dec 2026 (CET). The site still warns of delayed data and contains placeholder access links; participation is not confirmed open.",
+    "statusNote": "The organizer still lists preliminary development 2–16 Nov, validation 16 Nov–6 Dec and final submission 6 Dec 2026 (CET), while warning that data are delayed and dates will change. These dates remain provisional and are not exported as exact deadlines. Access links are placeholders; participation is not confirmed open.",
     "dataAvailable": "not-yet-released",
     "taskType": [
       "prognosis",
@@ -5523,14 +5661,14 @@ window.CHALLENGES = [
     "prizeType": "none",
     "venueFamily": "MICCAI",
     "venueType": "conference",
-    "lastVerifiedISO": "2026-10-25",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "BIG-MRI organizer schedule and release warning",
         "url": "https://big-radboudumc.github.io/",
         "type": "organizer",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       }
     ],
     "phases": [
@@ -5540,8 +5678,8 @@ window.CHALLENGES = [
         "label": "Planned preliminary development",
         "startISO": "2026-11-02",
         "endISO": "2026-11-16",
-        "startEstimated": false,
-        "endEstimated": false,
+        "startEstimated": true,
+        "endEstimated": true,
         "participation": true,
         "acceptingNewTeams": false,
         "rolling": false,
@@ -5556,8 +5694,8 @@ window.CHALLENGES = [
         "label": "Planned validation",
         "startISO": "2026-11-16",
         "endISO": "2026-12-06",
-        "startEstimated": false,
-        "endEstimated": false,
+        "startEstimated": true,
+        "endEstimated": true,
         "participation": true,
         "acceptingNewTeams": false,
         "rolling": false,
@@ -5573,7 +5711,7 @@ window.CHALLENGES = [
         "startISO": null,
         "endISO": "2026-12-06",
         "startEstimated": false,
-        "endEstimated": false,
+        "endEstimated": true,
         "participation": true,
         "acceptingNewTeams": false,
         "rolling": false,
@@ -5592,7 +5730,7 @@ window.CHALLENGES = [
     "venue": "JRC 2027 / JSRT",
     "platform": "JSRT entry form / designated cloud storage",
     "url": "https://www.jsrt.or.jp/gmeeting/soukai83eng/?page_id=63",
-    "statusNote": "Entry is open through 18 Dec 2026 at 17:00 JST; evaluation predictions and a method document are due 29 Jan 2027 at 17:00 JST. Each team must include a JSRT, JRS or JSMP member. Training material is scheduled for early November.",
+    "statusNote": "Entry is open through 18 Dec 2026 at 17:00 JST; evaluation predictions and a method document are due 29 Jan 2027 at 17:00 JST. Each team must include a JSRT, JRS or JSMP member. Training materials are scheduled for early November; delivery to registered teams has not been independently confirmed.",
     "dataAvailable": "not-yet-released",
     "taskType": [
       "localization",
@@ -5612,14 +5750,14 @@ window.CHALLENGES = [
     "prizeType": "cash",
     "venueFamily": "JRC",
     "venueType": "conference",
-    "lastVerifiedISO": "2026-10-25",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "JSRT challenge task, eligibility and deadlines",
         "url": "https://www.jsrt.or.jp/gmeeting/soukai83eng/?page_id=63",
         "type": "organizer",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       }
     ],
     "phases": [
@@ -5700,14 +5838,14 @@ window.CHALLENGES = [
     "prizeType": "cash",
     "venueFamily": "Standalone",
     "venueType": "platform",
-    "lastVerifiedISO": "2026-10-25",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "AnVIL official challenge announcement and dates",
         "url": "https://anvilproject.org/events/cm4ai-anvil2026-dream-challenge",
         "type": "organizer",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "platform",
@@ -5744,7 +5882,7 @@ window.CHALLENGES = [
     "venue": "Kaggle / UMUD 2026",
     "platform": "Kaggle",
     "url": "https://www.kaggle.com/competitions/umud-challenge-muscle-architecture-in-ultrasound-data/overview",
-    "statusNote": "Open through 14 Nov 2026 at 23:00 UTC (18:00 EST). Submit predicted muscle-architecture measurements as CSV; prizes are denominated in CHF.",
+    "statusNote": "New-team entry and submissions are open through 14 Nov 2026 at 23:00 UTC (18:00 EST). Provisional top-three teams must release publicly licensed, reproducible code to qualify for CHF prizes. The organizer warns that duplicate training images can inflate internal validation scores; leaderboard scores are unaffected.",
     "dataAvailable": "on-registration",
     "taskType": [
       "regression"
@@ -5762,14 +5900,14 @@ window.CHALLENGES = [
     "prizeType": "cash",
     "venueFamily": "Standalone",
     "venueType": "platform",
-    "lastVerifiedISO": "2026-10-25",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "Kaggle UMUD overview, deadline and awards",
         "url": "https://www.kaggle.com/competitions/umud-challenge-muscle-architecture-in-ultrasound-data/overview",
         "type": "platform",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       }
     ],
     "phases": [
@@ -5820,14 +5958,14 @@ window.CHALLENGES = [
     "prizeType": "cash",
     "venueFamily": "ECCV",
     "venueType": "workshop",
-    "lastVerifiedISO": "2026-10-25",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "MedVidU official challenge and workshop schedule",
         "url": "https://medvidu.github.io/",
         "type": "organizer",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       }
     ],
     "phases": [
@@ -5889,7 +6027,7 @@ window.CHALLENGES = [
     "venue": "WACV 2027 · CVPath workshop",
     "platform": "grand-challenge.org",
     "url": "https://owl.grand-challenge.org/",
-    "statusNote": "Registration and sanity checks are open. The authoritative platform timeline gives testing 30 Oct–30 Nov 2026, overriding an earlier workshop opening date. Optional CVPath short papers are due 6 Nov. Sanity checks remain available until 7 Dec; this does not extend scored testing.",
+    "statusNote": "New teams can enter through 30 Nov 2026. The revised platform timeline moves scored testing to 5–30 Nov; optional CVPath short papers are extended to 13 Nov (23:59 AoE). Sanity checks remain available until 7 Dec and do not extend scored testing.",
     "dataAvailable": "on-registration",
     "taskType": [
       "prognosis",
@@ -5908,35 +6046,42 @@ window.CHALLENGES = [
     "prizeType": "recognition",
     "venueFamily": "WACV",
     "venueType": "workshop",
-    "lastVerifiedISO": "2026-10-25",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "OWL organizer challenge page",
         "url": "https://owl.grand-challenge.org/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "timeline",
         "label": "OWL authoritative phase timeline",
         "url": "https://owl.grand-challenge.org/timeline/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "workshop",
         "label": "WACV 2027 CVPath workshop and optional paper deadline",
         "url": "https://cvpath-vision4neuro.github.io/wacv2027/challenge.html",
         "type": "organizer",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "platform-status",
         "label": "Grand Challenge active sanity-check listing",
         "url": "https://grand-challenge.org/challenges/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
+      },
+      {
+        "id": "papers",
+        "label": "CVPath extended optional short-paper deadline",
+        "url": "https://cvpath-vision4neuro.github.io/wacv2027/cvpath.html",
+        "type": "organizer",
+        "lastCheckedISO": "2026-11-11"
       }
     ],
     "phases": [
@@ -5978,14 +6123,14 @@ window.CHALLENGES = [
         "id": "test",
         "type": "test",
         "label": "Scored test submission",
-        "startISO": "2026-10-30",
+        "startISO": "2026-11-05",
         "endISO": "2026-11-30",
         "startEstimated": false,
         "endEstimated": false,
         "participation": true,
         "acceptingNewTeams": false,
         "rolling": false,
-        "state": "upcoming",
+        "state": "active",
         "sourceIds": [
           "timeline"
         ]
@@ -5995,15 +6140,15 @@ window.CHALLENGES = [
         "type": "paper",
         "label": "Optional CVPath short paper",
         "startISO": null,
-        "endISO": "2026-11-06",
+        "endISO": "2026-11-13",
         "startEstimated": false,
         "endEstimated": false,
         "participation": false,
         "acceptingNewTeams": false,
         "rolling": false,
-        "state": "upcoming",
+        "state": "active",
         "sourceIds": [
-          "workshop"
+          "papers"
         ]
       }
     ]
@@ -6035,28 +6180,28 @@ window.CHALLENGES = [
     "prizeType": "none",
     "venueFamily": "Standalone",
     "venueType": "platform",
-    "lastVerifiedISO": "2026-10-25",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "TopBrain Version 2 organizer page",
         "url": "https://topbrain2026.grand-challenge.org/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "platform-status",
         "label": "TopBrain public platform status and overall window",
         "url": "https://grand-challenge.org/api/v1/challenges/TopBrain2026/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "phase-listing",
         "label": "Grand Challenge forthcoming phase listing",
         "url": "https://grand-challenge.org/challenges/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "dataset",
@@ -6111,7 +6256,7 @@ window.CHALLENGES = [
     "venue": "ICASSP 2027 · IEEE SP Cup",
     "platform": "IEEE SPS registration/submission portal",
     "url": "https://signalprocessingsociety.org/community-involvement/signal-processing-cup",
-    "statusNote": "Published team registration deadline was 25 Oct 2026; new-team entry has passed. Phase 1 is due 30 Nov and Phase 2 on 16 Jan 2027 for registered teams. Organizer data require a legal agreement; public or appropriately approved self-collected data are also permitted.",
+    "statusNote": "New-team registration closed 25 Oct 2026. Phase 1 work is due 30 Nov and Phase 2 on 16 Jan 2027 for registered teams. Teams require 3–10 undergraduates, a faculty supervisor and at least three SPS student members; organizer data require a legal agreement.",
     "dataAvailable": "on-registration",
     "taskType": [
       "regression",
@@ -6130,14 +6275,14 @@ window.CHALLENGES = [
     "prizeType": "cash",
     "venueFamily": "ICASSP",
     "venueType": "conference",
-    "lastVerifiedISO": "2026-10-25",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "IEEE SP Cup 2027 dates, eligibility and awards",
         "url": "https://signalprocessingsociety.org/community-involvement/signal-processing-cup",
         "type": "organizer",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "rules",
@@ -6175,7 +6320,7 @@ window.CHALLENGES = [
         "participation": true,
         "acceptingNewTeams": false,
         "rolling": false,
-        "state": "upcoming",
+        "state": "active",
         "sourceIds": [
           "official"
         ]
@@ -6222,7 +6367,7 @@ window.CHALLENGES = [
     "venue": "PRISM-AI study 2026",
     "platform": "grand-challenge.org",
     "url": "https://prisma24.grand-challenge.org/",
-    "statusNote": "Registration closed 30 Jun; existing teams can debug and submit to the delayed test phase from 2 Nov, with an explicit final deadline of 9 Nov 2026. Outcome-data retrieval may affect the schedule; timezone is not stated.",
+    "statusNote": "Registration closed 30 Jun and final test submissions closed 9 Nov 2026. The organizer now describes the evaluation of submitted algorithms on the hidden PRISMA set; new teams are not accepted.",
     "dataAvailable": "evaluation-only",
     "taskType": [
       "prognosis",
@@ -6241,21 +6386,21 @@ window.CHALLENGES = [
     "prizeType": "recognition",
     "venueFamily": "Standalone",
     "venueType": "platform",
-    "lastVerifiedISO": "2026-10-25",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "PRISM-AI organizer overview",
         "url": "https://prisma24.grand-challenge.org/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "timeline",
         "label": "PRISM-AI revised 2026 deadlines",
         "url": "https://prisma24.grand-challenge.org/timeline/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "dataset",
@@ -6269,7 +6414,7 @@ window.CHALLENGES = [
         "label": "PRISM-AI participation rules",
         "url": "https://prisma24.grand-challenge.org/rules/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       }
     ],
     "phases": [
@@ -6331,7 +6476,7 @@ window.CHALLENGES = [
     "venue": "SIPAIM 2026",
     "platform": "ICM registration / submission portal",
     "url": "https://alexandrojim.github.io/tem-challenge/",
-    "statusNote": "Registration is open through 9 Nov 2026 at 23:59 CET. Final deadline conflicts: loaded organizer overview says 13 Nov, while the conference and upload panel say 24 Nov. Confirm with organizers; no exact final deadline is exported.",
+    "statusNote": "Registration closed 9 Nov 2026 at 23:59 CET. Registered teams can submit through 13 Nov 2026 at 23:59:59 CET; the organizer overview, upload panel and conference listing now agree. At least one winning-team member must register for the SIPAIM conference or workshop to claim the award.",
     "dataAvailable": "on-registration",
     "taskType": [
       "instance segmentation"
@@ -6349,21 +6494,21 @@ window.CHALLENGES = [
     "prizeType": "cash",
     "venueFamily": "SIPAIM",
     "venueType": "conference",
-    "lastVerifiedISO": "2026-10-25",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "SIPAIM TEM organizer portal (rendered registration and awards)",
         "url": "https://alexandrojim.github.io/tem-challenge/",
         "type": "organizer",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "design",
         "label": "Loaded organizer overview and 13 Nov deadline",
         "url": "https://alexandrojim.github.io/tem-challenge/content/challenge.md",
         "type": "organizer",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "dataset",
@@ -6374,10 +6519,10 @@ window.CHALLENGES = [
       },
       {
         "id": "conference",
-        "label": "SIPAIM conference challenge listing and conflicting 24 Nov date",
+        "label": "SIPAIM conference challenge listing and 13 Nov submission deadline",
         "url": "https://www.sipaim.org/challenge",
         "type": "organizer",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       }
     ],
     "phases": [
@@ -6400,15 +6545,15 @@ window.CHALLENGES = [
       {
         "id": "final",
         "type": "final-submission",
-        "label": "Final submission (13/24 Nov conflict; confirm date)",
+        "label": "Final submission (registered teams only)",
         "startISO": null,
-        "endISO": null,
+        "endISO": "2026-11-13",
         "startEstimated": false,
         "endEstimated": false,
         "participation": true,
         "acceptingNewTeams": false,
         "rolling": false,
-        "state": "upcoming",
+        "state": "active",
         "sourceIds": [
           "design",
           "conference"
@@ -6458,21 +6603,21 @@ window.CHALLENGES = [
     "prizeType": "recognition",
     "venueFamily": "MICCAI",
     "venueType": "conference",
-    "lastVerifiedISO": "2026-10-25",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "PANTHER organizer overview",
         "url": "https://panther.grand-challenge.org/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "timeline",
         "label": "PANTHER explicit post-challenge reopening",
         "url": "https://panther.grand-challenge.org/timeline/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "dataset",
@@ -6493,7 +6638,7 @@ window.CHALLENGES = [
         "label": "PANTHER platform operational window",
         "url": "https://grand-challenge.org/api/v1/challenges/PANTHER/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       }
     ],
     "phases": [
@@ -6543,14 +6688,14 @@ window.CHALLENGES = [
     "prizeType": "recognition",
     "venueFamily": "MICCAI",
     "venueType": "conference",
-    "lastVerifiedISO": "2026-10-25",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "TrackRAD explicit post-challenge opening",
         "url": "https://trackrad2025.grand-challenge.org/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "dataset",
@@ -6564,14 +6709,14 @@ window.CHALLENGES = [
         "label": "TrackRAD post-challenge rules and resources",
         "url": "https://trackrad2025.grand-challenge.org/rules/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "platform-window",
         "label": "TrackRAD platform operational window",
         "url": "https://grand-challenge.org/api/v1/challenges/TrackRad2025/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       }
     ],
     "phases": [
@@ -6623,21 +6768,21 @@ window.CHALLENGES = [
     "prizeType": "recognition",
     "venueFamily": "MICCAI",
     "venueType": "conference",
-    "lastVerifiedISO": "2026-10-25",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "SynthRAD2025 organizer overview",
         "url": "https://synthrad2025.grand-challenge.org/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "rules",
         "label": "SynthRAD2025 post-challenge schedule and centre-specific licences",
         "url": "https://synthrad2025.grand-challenge.org/rules/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "dataset",
@@ -6692,14 +6837,14 @@ window.CHALLENGES = [
     "prizeType": "recognition",
     "venueFamily": "MICCAI",
     "venueType": "conference",
-    "lastVerifiedISO": "2026-10-25",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "ULS23 October 2026 leaderboard update",
         "url": "https://uls23.grand-challenge.org/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "dataset",
@@ -6755,14 +6900,14 @@ window.CHALLENGES = [
     "prizeType": "recognition",
     "venueFamily": "MICCAI",
     "venueType": "conference",
-    "lastVerifiedISO": "2026-10-25",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "PI-CAI organizer overview",
         "url": "https://pi-cai.grand-challenge.org/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "dataset",
@@ -6783,14 +6928,14 @@ window.CHALLENGES = [
         "label": "Registered design: continuous validation/tuning after 2022",
         "url": "https://zenodo.org/records/6522364",
         "type": "organizer",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "platform-status",
         "label": "PI-CAI current public platform status",
         "url": "https://grand-challenge.org/api/v1/challenges/PI-CAI/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       }
     ],
     "phases": [
@@ -6839,14 +6984,14 @@ window.CHALLENGES = [
     "prizeType": "recognition",
     "venueFamily": "NeurIPS",
     "venueType": "platform",
-    "lastVerifiedISO": "2026-10-25",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "CellSeg ongoing submission instructions",
         "url": "https://neurips22-cellseg.grand-challenge.org/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "dataset",
@@ -6867,7 +7012,7 @@ window.CHALLENGES = [
         "label": "CellSeg current public platform status",
         "url": "https://grand-challenge.org/api/v1/challenges/NeurIPS22-CellSeg/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       }
     ],
     "phases": [
@@ -6916,14 +7061,14 @@ window.CHALLENGES = [
     "prizeType": "recognition",
     "venueFamily": "MICCAI",
     "venueType": "conference",
-    "lastVerifiedISO": "2026-10-25",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "ToothFairy3 organizer and post-challenge phases",
         "url": "https://toothfairy3.grand-challenge.org/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "dataset",
@@ -6944,7 +7089,7 @@ window.CHALLENGES = [
         "label": "ToothFairy3 public operational window",
         "url": "https://grand-challenge.org/api/v1/challenges/ToothFairy3/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-25"
+        "lastCheckedISO": "2026-11-11"
       }
     ],
     "phases": [
@@ -6995,35 +7140,35 @@ window.CHALLENGES = [
     "prizeType": "recognition",
     "venueFamily": "ISBI",
     "venueType": "platform",
-    "lastVerifiedISO": "2026-10-26",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "Cell Tracking benchmark and monthly evaluation",
         "url": "https://celltrackingchallenge.net/",
         "type": "organizer",
-        "lastCheckedISO": "2026-10-26"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "news",
         "label": "Cell Linking opened for online submissions on 15 Oct 2026",
         "url": "https://celltrackingchallenge.net/news/",
         "type": "organizer",
-        "lastCheckedISO": "2026-10-26"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "submissions",
         "label": "Submission formats, executable requirements and evaluation resources",
         "url": "https://celltrackingchallenge.net/submission-of-results/",
         "type": "organizer",
-        "lastCheckedISO": "2026-10-26"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "registration",
         "label": "Registration process and account conditions",
         "url": "https://celltrackingchallenge.net/registration/",
         "type": "organizer",
-        "lastCheckedISO": "2026-10-26"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "dataset",
@@ -7112,14 +7257,14 @@ window.CHALLENGES = [
     "prizeType": "recognition",
     "venueFamily": "MICCAI",
     "venueType": "platform",
-    "lastVerifiedISO": "2026-10-26",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "DRAC post-challenge entry and submission instructions",
         "url": "https://drac22.grand-challenge.org/post-challenge-submission/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-26"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "data",
@@ -7140,7 +7285,7 @@ window.CHALLENGES = [
         "label": "DRAC current platform status",
         "url": "https://grand-challenge.org/api/v1/challenges/DRAC22/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-26"
+        "lastCheckedISO": "2026-11-11"
       }
     ],
     "phases": [
@@ -7190,14 +7335,14 @@ window.CHALLENGES = [
     "prizeType": "recognition",
     "venueFamily": "MICCAI",
     "venueType": "platform",
-    "lastVerifiedISO": "2026-10-26",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "AMOS organizer post-challenge test-submission announcement",
         "url": "https://amos22.grand-challenge.org/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-26"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "instructions",
@@ -7218,7 +7363,7 @@ window.CHALLENGES = [
         "label": "AMOS regular evaluation remains OPEN",
         "url": "https://grand-challenge.org/api/v1/challenges/AMOS22/",
         "type": "platform",
-        "lastCheckedISO": "2026-10-26"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "new-site",
@@ -7275,21 +7420,21 @@ window.CHALLENGES = [
     "prizeType": "none",
     "venueFamily": "ImageCLEF",
     "venueType": "conference",
-    "lastVerifiedISO": "2026-10-26",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "Official 2027 task announcement and TBA schedule",
         "url": "https://www.imageclef.org/2027/medical/caption",
         "type": "organizer",
-        "lastCheckedISO": "2026-10-26"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "programme",
         "label": "ImageCLEF 2027 programme and general TBA schedule",
         "url": "https://www.imageclef.org/2027",
         "type": "organizer",
-        "lastCheckedISO": "2026-10-26"
+        "lastCheckedISO": "2026-11-11"
       }
     ],
     "phases": [
@@ -7356,21 +7501,21 @@ window.CHALLENGES = [
     "prizeType": "none",
     "venueFamily": "ImageCLEF",
     "venueType": "conference",
-    "lastVerifiedISO": "2026-10-26",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "Official 2027 task announcement and TBA schedule",
         "url": "https://www.imageclef.org/2027/medical/gans",
         "type": "organizer",
-        "lastCheckedISO": "2026-10-26"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "programme",
         "label": "ImageCLEF 2027 programme and general TBA schedule",
         "url": "https://www.imageclef.org/2027",
         "type": "organizer",
-        "lastCheckedISO": "2026-10-26"
+        "lastCheckedISO": "2026-11-11"
       }
     ],
     "phases": [
@@ -7436,21 +7581,21 @@ window.CHALLENGES = [
     "prizeType": "none",
     "venueFamily": "ImageCLEF",
     "venueType": "conference",
-    "lastVerifiedISO": "2026-10-26",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "Official 2027 task announcement and TBA schedule",
         "url": "https://www.imageclef.org/2027/medical/medvqa-gi",
         "type": "organizer",
-        "lastCheckedISO": "2026-10-26"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "programme",
         "label": "ImageCLEF 2027 programme and general TBA schedule",
         "url": "https://www.imageclef.org/2027",
         "type": "organizer",
-        "lastCheckedISO": "2026-10-26"
+        "lastCheckedISO": "2026-11-11"
       }
     ],
     "phases": [
@@ -7517,21 +7662,21 @@ window.CHALLENGES = [
     "prizeType": "none",
     "venueFamily": "ImageCLEF",
     "venueType": "conference",
-    "lastVerifiedISO": "2026-10-26",
+    "lastVerifiedISO": "2026-11-11",
     "sources": [
       {
         "id": "official",
         "label": "Official 2027 task announcement and TBA schedule",
         "url": "https://www.imageclef.org/2027/medical/mediqa",
         "type": "organizer",
-        "lastCheckedISO": "2026-10-26"
+        "lastCheckedISO": "2026-11-11"
       },
       {
         "id": "programme",
         "label": "ImageCLEF 2027 programme and general TBA schedule",
         "url": "https://www.imageclef.org/2027",
         "type": "organizer",
-        "lastCheckedISO": "2026-10-26"
+        "lastCheckedISO": "2026-11-11"
       }
     ],
     "phases": [

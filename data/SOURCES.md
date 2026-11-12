@@ -43,7 +43,7 @@ Conference names alone miss independent benchmarks and shared tasks. Combine eac
 
 Exclude generic health innovation prizes, medical exams, photography/image-aesthetic contests, non-imaging omics challenges, paper-only calls and general computer-vision contests without a biomedical imaging task. For example, Virtual Cell Challenge 2026 is active but predicts gene-expression perturbation responses; it is outside this image-analysis catalog. Likewise, AMOS-MM data availability and placeholder leaderboards do not prove a current submission phase.
 
-The 26 October review checked these broader areas through organizer pages and public platform records. It did not reverify all older records, every platform entry, gated downloads or actual submission workflows. RETOUCH's organizer invitation conflicts with its CLOSED registry state and inaccessible submission page; LUNA25 and PUMA have CLOSED registry states. Keep them as leads pending explicit confirmation rather than advertise current entry.
+The 11 November review revisited organizer pages, public platform records and the discovery hubs above. It reverified 70 of 80 status records; 10 retain older verification dates. Gated downloads, account registration and actual submissions were not exercised. Previously deferred RETOUCH, LUNA25 and PUMA leads were not promoted without fresh evidence of reopened entry. Keep a public dataset or a visible Join button separate from confirmed participation.
 
 ## Review procedure
 
@@ -51,11 +51,22 @@ The 26 October review checked these broader areas through organizer pages and pu
 2. Follow each candidate to its **official organizer or host page**. Capture its exact URL, status, key dates, platform, modality, task, and any access restriction.
 3. De-duplicate a cluster of sub-challenges only when it has a shared registration and schedule; otherwise list tracks separately.
 4. Keep `live` for continuous leaderboards, `open` for an active registration or submission phase, and `upcoming` for an announced challenge with no active participation phase. Do not call a data release alone “open” unless registration or participation is actually available.
-5. Mark a phase date as estimated only when the official page does not state an exact date. Preserve each official page in `sources`, reference it from every status-driving phase through `sourceIds`, and set `lastVerifiedISO` only after the record has actually been checked.
+5. Keep exact dates when supported by the official page; flag explicitly provisional or unresolved dates as estimated so they do not enter exact calendar exports. Leave contradictory boundaries null when neither is authoritative. Preserve each official page in `sources`, reference it from every status-driving phase through `sourceIds`, and set `lastVerifiedISO` only after the record has actually been checked.
 6. Model registration, development, validation, testing, final submission, papers, results, and events as separate `phases`; conference dates must not stand in for unknown participation deadlines.
 7. Regenerate `data/challenges.js`, validate `data/challenges.json` against `data/challenges.schema.json`, update the visible last-updated count/date, preview the tracker and timeline, then commit the dataset, documentation, and generated copy together.
 
 ## Review log
+
+### 2026-11-11 — source and date refresh
+
+- Kept **80 records** and freshly verified **70** status records. **10** retain their previous stamps: BraTS, FLARE AutoMSC, Learn2Reg, FMC-UIA, BiomedSegFM Interactive/Text, CVPR CT-Dx, FoundUS, MultiSAT and CSV2026. Bot challenges, application shells and an old conference listing do not count as fresh participation verification.
+- Repaired the **CXR-LT** and **EndoUC** official URLs after the old addresses returned 404. Corrected access descriptions and removed unsupported exact participant cutoffs/openings; conference sessions remain separate event phases.
+- Resolved **SIPAIM** to **13 Nov, 23:59:59 CET**, with new-team registration closed **9 Nov**. Updated **OWL** testing to **5–30 Nov** and its optional short-paper deadline to **13 Nov**. **PRISM-AI** is closed after **9 Nov**; **FaceVitals** Phase 1 remains active for registered teams.
+- Followed the new **CHIMERA-Agent Phase 2** page: training announcement **2 Nov**, provisional validation **15 Nov** and provisional final submission **15 Dec**. New-team admission remains unconfirmed; provisional dates are excluded from exact calendar exports.
+- Confirmed **UMUD** new-team entry and its **14 Nov, 23:00 UTC** cutoff in the rendered, signed-out Kaggle page after plain retrieval returned an empty shell. Preserved CHF awards and added the organizer's code/reproducibility and duplicate-training-image notices.
+- Re-read the registered **FeTS/TriALS-Report 2027** PDF schedules; retained their planned status. **BIG-MRI** still has delayed data/placeholder links; **COBRA** retains conflicting test-opening warnings; the four **ImageCLEF 2027** schedules are still TBA.
+- Revisited MICCAI/SIG, Grand Challenge, ISBI 2027, MIDL 2027, AAPM, RSNA, CVPR/ECCV, WACV, IEEE SP Cup, SIPAIM, JRC, AnVIL, Cell Tracking, ImageCLEF and AI4Life sources. No new record was added without consistent primary evidence.
+- Regenerated browser data and updated cache references for all four experiences. Detailed sources, verification limits and delivery checks: [11 November evidence](EVIDENCE.md#11-november-2026-source-and-date-refresh).
 
 ### 2026-10-26 — broader keywords and deployment audit
 

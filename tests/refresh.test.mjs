@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
-import { deriveChallengeState } from "../assets/challenge-core.js";
+import { createCalendarText, deriveChallengeState } from "../assets/challenge-core.js";
 
 const data = JSON.parse(await readFile(new URL("../data/challenges.json", import.meta.url), "utf8"));
 const get = (id) => data.find((challenge) => challenge.id === id);
@@ -35,10 +35,11 @@ test("scored deadlines stay separate from debugging windows and unspecified date
   assert.equal(state("trials-report27").finalSubmissionDeadline, "2027-09-10");
   assert.equal(state("topbrainv2").finalSubmissionDeadline, null);
   assert.equal(get("chimera-agent26").phases.find((phase) => phase.id === "round-2").startISO, null);
-  assert.equal(get("chimera-agent26").phases.find((phase) => phase.id === "round-2").endISO, null);
+  assert.equal(get("chimera-agent26").phases.find((phase) => phase.id === "round-2").endISO, "2026-12-15");
+  assert.equal(get("chimera-agent26").phases.find((phase) => phase.id === "round-2").endEstimated, true);
 });
 
-test("additional events preserve eligibility and conflicting deadlines", () => {
+test("additional events preserve eligibility and resolved deadlines", () => {
   assert.equal(state("facevitals27").nextJoinDeadline, "2026-10-25");
   assert.equal(deriveChallengeState(get("facevitals27"), "2026-10-26").canJoinNow, false);
   assert.equal(state("prisma26").status, "open");
@@ -46,8 +47,8 @@ test("additional events preserve eligibility and conflicting deadlines", () => {
   assert.equal(state("prisma26").finalSubmissionDeadline, "2026-11-09");
   assert.equal(get("prisma26").dataAvailable, "evaluation-only");
   assert.equal(state("sipaimtem26").nextJoinDeadline, "2026-11-09");
-  assert.equal(state("sipaimtem26").finalSubmissionDeadline, null);
-  assert.match(get("sipaimtem26").statusNote, /13 Nov.*24 Nov/);
+  assert.equal(state("sipaimtem26").finalSubmissionDeadline, "2026-11-13");
+  assert.match(get("sipaimtem26").statusNote, /Registered teams.*13 Nov/);
   for (const id of ["picai22", "cellseg22", "uls23"]) assert.equal(state(id).status, "live", id);
   for (const id of ["panther25", "trackrad25", "synthrad25", "toothfairy3"]) {
     assert.equal(state(id).status, "open", id);
@@ -88,4 +89,39 @@ test("expanded discovery separates ongoing evaluation from announced shared task
   assert.equal(get("celltracking").phases.find(p => p.id === "linking").startISO, "2026-10-15");
   assert.equal(get("drac22").datasetSizeGB, 2.239);
   assert.equal(get("amos22").datasetSizeGB, 24.234);
+});
+
+test("November review separates closed entry, active restricted rounds, and provisional dates", () => {
+  const november = id => deriveChallengeState(get(id), "2026-11-11");
+  assert.equal(november("prisma26").status, "closed");
+  for (const id of ["sipaimtem26", "facevitals27", "clearec26"]) {
+    assert.equal(november(id).status, "open", id);
+    assert.equal(november(id).canJoinNow, false, id);
+  }
+  assert.equal(november("sipaimtem26").finalSubmissionDeadline, "2026-11-13");
+  assert.equal(deriveChallengeState(get("sipaimtem26"), "2026-11-14").status, "closed");
+  assert.equal(november("owl27").currentPhases.find(p => p.id === "test").startISO, "2026-11-05");
+  assert.equal(get("owl27").phases.find(p => p.id === "paper").endISO, "2026-11-13");
+  for (const id of ["bigmri26", "chimera-agent26", "learn2reg26"]) {
+    assert.equal(november(id).status, "upcoming", id);
+    assert.equal(november(id).canJoinNow, false, id);
+  }
+  const calendar = createCalendarText([get("sipaimtem26"), get("chimera-agent26"), get("bigmri26")]);
+  assert.match(calendar, /UID:sipaimtem26-final@/);
+  assert.doesNotMatch(calendar, /UID:chimera-agent26-(round-2|validation-2)@/);
+  assert.doesNotMatch(calendar, /UID:bigmri26-/);
+  assert.equal(november("umud26").canJoinNow, true);
+  assert.equal(november("umud26").nextSubmissionDeadline, "2026-11-14");
+  assert.equal(get("foundus26").lastVerifiedISO, "2026-08-15");
+});
+
+test("repaired organizer sources do not turn conference dates into participant cutoffs", () => {
+  assert.equal(get("cxrlt26").url, "https://rad-lt.github.io/CXR-LT-2026/");
+  assert.equal(get("endouc").url, "https://endouc.github.io/EndoUC-CV.github.io/");
+  assert.equal(get("cxrlt26").phases.find(p => p.id === "test").startISO, null);
+  for (const id of ["endouc", "csv26"]) {
+    assert.equal(get(id).phases.find(p => p.id === "development").endISO, null, id);
+    assert.ok(get(id).phases.some(p => p.type === "event" && !p.participation), id);
+    assert.equal(deriveChallengeState(get(id), "2026-11-11").status, "closed", id);
+  }
 });

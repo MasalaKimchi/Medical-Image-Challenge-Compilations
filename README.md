@@ -24,7 +24,7 @@ Know a challenge we should track? [Suggest it](https://github.com/MasalaKimchi/M
 
 ## Coverage snapshot
 
-Catalog and status snapshot updated **26 October 2026**. This release expands coverage from **54 to 80 records**, adds dataset/source details and corrects stale participation dates.
+Catalog and status snapshot updated **11 November 2026**. The catalog contains **80 records**; this refresh corrects participation dates, source addresses and stale status notes.
 
 | Venue family | Challenges tracked |
 |---|---:|
@@ -43,11 +43,11 @@ Catalog and status snapshot updated **26 October 2026**. This release expands co
 | ImageCLEF | 4 |
 | **Total** | **80** |
 
-The 25 October discovery and gap-fill passes added **19 records** and enriched **20 existing entries** with verified cohort counts, storage, awards, access rules and corrected dates. The 26 October expansion added **7 more**: Cell Tracking/Linking, DRAC, AMOS22, and the announced 2027 ImageCLEF Caption, GANs, MEDVQA-GI and MEDIQA-MAGIC challenges. **45 of 80** records have fresh status verification; **35 retain older status checks**. This is broad coverage, not an exhaustive census. The [source and keyword plan](data/SOURCES.md#discovery-keywords-and-scope) records search areas and exclusions.
+**70 of 80** records have status verification dated 11 November; **10 retain older checks** because their sources were blocked, incomplete or insufficient to confirm participation. The refresh repairs the CXR-LT and EndoUC organizer links, resolves SIPAIM's conflicting final dates and records CHIMERA Phase 2's provisional schedule. Dataset sizes and downloads were not comprehensively revalidated. Coverage remains non-exhaustive; the [source and keyword plan](data/SOURCES.md#discovery-keywords-and-scope) records search areas and exclusions.
 
-Derived status: **10 live, 13 open, 12 upcoming or awaiting confirmation, and 45 closed**. Ongoing benchmark submissions do not reopen their original cash-prize competitions. PRISM-AI and CLEAR-EC are restricted to previously registered or advancing teams. Learn2Reg and DoseRAD availability remains unconfirmed. All four ImageCLEF 2027 task schedules are TBA. See the [latest evidence](data/EVIDENCE.md#26-october-2026-expanded-discovery-and-deployment-check) for sources, rejected leads and deployment status.
+Derived status on 11 November: **10 live, 13 open, 11 upcoming or awaiting confirmation, and 46 closed**. **20** records currently allow new-team entry, including ongoing benchmarks. SIPAIM, FaceVitals and CLEAR-EC have active rounds for registered or advancing teams only. PRISM-AI submissions have closed. Learn2Reg and DoseRAD availability remains unconfirmed; all four ImageCLEF 2027 task schedules remain TBA. See the [latest evidence](data/EVIDENCE.md#11-november-2026-source-and-date-refresh) for corrections and unresolved checks.
 
-Near-term actions include PRISM-AI testing (**9 Nov**, registered teams), SIPAIM TEM entry (**9 Nov**, conflicting final dates), UMUD (**14 Nov**), OWL (**30 Nov**), Light My Cells 2 (**13 Dec** final evaluation), and JRC entry (**18 Dec**). FaceVitals entry closed **25 Oct**; its future rounds are for registered teams. Cell Map DREAM closes **1 Feb 2027** and COBRA **15 Feb**. BIG-MRI still warns of delayed access; the MICCAI 2027 FeTS/TriALS schedules remain planned. No upcoming CVPR or ECCV participant competition was verified.
+Near-term actions include SIPAIM final submissions (**13 Nov, registered teams**), optional OWL/CVPath short papers (**13 Nov, extended**), UMUD (**14 Nov, 23:00 UTC**), CLEAR-EC (**15 Nov, advancing teams**), OWL scored testing and FaceVitals Phase 1 (**30 Nov**), Light My Cells 2 final evaluation (**13 Dec**), and JRC entry (**18 Dec**). CHIMERA Phase 2 lists validation from **15 Nov** and a **15 Dec provisional deadline**; new-team admission is unconfirmed and provisional dates are omitted from calendar exports. Cell Map DREAM closes **1 Feb 2027** and COBRA **15 Feb**. BIG-MRI still warns of delayed access; the MICCAI 2027 FeTS/TriALS schedules remain planned. No newly open CVPR or ECCV participant competition was verified.
 
 ## The Tracker
 

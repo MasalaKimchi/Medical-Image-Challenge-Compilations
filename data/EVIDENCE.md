@@ -1,4 +1,57 @@
-# Official-source verification matrix
+# Official-source verification evidence
+
+## 11 November 2026 source and date refresh
+
+Review date: **2026-11-11, America/New_York**. The catalog remains at **80 records**. **70** status records were reverified; **10** retain their real previous verification dates. On this date the shared rules derive **10 live, 13 open, 11 upcoming/awaiting confirmation and 46 closed** records. **20** allow new-team entry; the three other active records are restricted rounds. Status verification does not certify downloads, dataset counts, registration or a successful submission.
+
+### Corrected dates, participation and source addresses
+
+| Record | Evidence checked and resulting change |
+|---|---|
+| SIPAIM TEM | The [organizer overview](https://alexandrojim.github.io/tem-challenge/content/challenge.md), [upload panel](https://alexandrojim.github.io/tem-challenge/) and [conference listing](https://www.sipaim.org/challenge) now agree on **13 Nov, 23:59:59 CET** for submissions. Mandatory registration closed **9 Nov**. The round remains active for registered teams only; the confirmed final date can now be exported. Conference/workshop attendance requirements for awards remain visible. |
+| OWL | The [platform timeline](https://owl.grand-challenge.org/timeline/) strikes out **30 Oct** and replaces it with **5 Nov** for testing. The scored cutoff remains **30 Nov**; sanity checks through **7 Dec** do not extend it. The [CVPath call](https://cvpath-vision4neuro.github.io/wacv2027/cvpath.html) extends optional short papers/abstracts to **13 Nov, 23:59 AoE**, overriding the older 6 Nov text on the challenge timeline. |
+| CHIMERA-Agent | Followed the newly linked [Phase 2 page](https://chimera-agent.grand-challenge.org/chimera-agent-phase-2/): updated training schemas announced **2 Nov**, validation **15 Nov**, validation/test cutoff **15 Dec**. The page explicitly calls these dates provisional. Added separate data-release, validation and final phases; provisional boundaries are flagged and omitted from exact calendar exports. The data-download page returns 403, and current new-team admission is unconfirmed. The old November-only awards text is superseded by the Phase 2 schedule. |
+| PRISM-AI | The [timeline](https://prisma24.grand-challenge.org/timeline/) confirms final submissions **9 Nov**; the [rules](https://prisma24.grand-challenge.org/rules/) reject new participants. Updated the stale open-round wording to closed/evaluation. |
+| FaceVitals | The [IEEE organizer](https://signalprocessingsociety.org/community-involvement/signal-processing-cup) retains **25 Oct** registration, **30 Nov** Phase 1 and **16 Jan 2027** Phase 2 deadlines. Marked Phase 1 active for existing teams; preserved undergraduate-team and SPS membership restrictions. |
+| UMUD | Plain HTTP/web retrieval returned an empty shell and the public list API required authentication. The rendered, signed-out [Kaggle overview](https://www.kaggle.com/competitions/umud-challenge-muscle-architecture-in-ultrasound-data/overview) exposes **Join Competition** and a close-time tooltip of **14 Nov 2026, 18:00 EST / 23:00 UTC**. This supports a fresh verification stamp. Preserved CHF awards and added the organizer's top-three code/reproducibility requirements and duplicate-training-image warning. No registration was submitted. |
+| CXR-LT | The old URL returned **404**; the [current organizer page](https://rad-lt.github.io/CXR-LT-2026/) confirms closure **3 Feb**. Its overview and key-dates table disagree about test opening, so that boundary is now null. The page advertises **160,000+** images and **30 training / 6 unseen labels**; prior reports use different cohort counts, so the catalog identifies the organizer's advertised figure. Label use/deletion restrictions replace the misleading unrestricted-public-access description. |
+| EndoUC | The old URL returned **404**; the [current organizer page](https://endouc.github.io/EndoUC-CV.github.io/) publishes final-test results and the completed **8–11 Apr** ISBI event. It requires a signed agreement and Synapse registration. The January results entry has a year typo and gives no reliable final participant cutoff; removed the old conference-start-as-deadline, retained an unknown cutoff, and separated the exact **26 Feb** paper deadline and conference event. |
+| CSV2026 | The [ISBI programme](https://biomedicalimaging.org/2026/challenges/) establishes the **11 Apr** conference session, not exact entry/submission dates. Removed the unsupported competition window and added a separate event. The older status verification stamp is retained because a current participant workflow could not be established. |
+| HECKTOR / MAMA-Synth | The [HECKTOR timeline](https://hecktor26.grand-challenge.org/timeline/) gives **13 Aug** for the top-five announcement, replacing 20 Aug. The [MAMA-Synth schedule](https://mamasynth.grand-challenge.org/) replaces **1 Aug** results with **2 Aug**. Both competition submission windows remain closed. |
+| Completed summer rounds | Removed stale open/future wording from FOMO26, RARE26, iMED, MRIxFields, AMPLIFAI, ORena SAVE FOCUS and SurgVU. [AMPLIFAI's organizer](https://um-ihc-ca2i.github.io/amplifai-challenge/) explicitly declares completion; it now supplies the primary link and status evidence while Codabench is protected. [ORena](https://or-arena.org/save-focus/) publishes results and completed awards; replaced its obsolete official-source address with this current organizer source. |
+
+### Reconfirmed schedules and unresolved sources
+
+- [FeTS 2027](https://zenodo.org/records/19852083) registered design, **page 9**: **1 Feb** registration/data and **31 Jul 2027** short papers/source code. [TriALS-Report](https://zenodo.org/records/19849408) design, **page 8**: **1 Jan** website/challenge registration; **14 Jan** team registration/data; **14 Feb** validation; **1 Aug** registration close; **10 Sep** Docker; **17 Sep** methodology. The two PDFs were read directly. These remain planned 2027 participation schedules, not open entry or verified working Synapse endpoints.
+- [BIG-MRI](https://big-radboudumc.github.io/) still warns of delayed data and future schedule adjustments despite listing **2–16 Nov**, **16 Nov–6 Dec** and **6 Dec** phases. Kept the published dates as provisional and excluded them from exact exports; placeholder links do not establish active participation.
+- [COBRA's timetable](https://cobra2026.grand-challenge.org/timetablerules/) retains validation **1 Dec**, final testing **29 Jan–15 Feb**, and a post-challenge phase in 2027. The [platform listing](https://grand-challenge.org/challenges/) instead advertises a **15 Jan** test opening. The existing disagreement warning remains; registration/training are supported by organizer evidence.
+- [CLEAR-EC](https://clear-ec.grand-challenge.org/) and the platform listing support **15 Nov** Phase II submissions by advancing teams. The [four ImageCLEF 2027 task pages](https://www.imageclef.org/2027) still have TBA participation schedules. Rechecked the ongoing Cell Tracking, DRAC, AMOS, PI-CAI, CellSeg, ULS23, BEETLE, DALPHIN, ReXGrounding, ATM and post-challenge benchmark sources without reopening their original prize rounds.
+
+The following **10** records were attempted but did **not** receive a new status verification stamp:
+
+| Record | Retained stamp | Reason |
+|---|---|---|
+| BraTS | 23 Jul | Synapse application shell; the phase evidence was not exposed. |
+| FLARE AutoMSC | 23 Jul | Codabench bot-check page, including its public competition endpoint. |
+| FMC-UIA | 23 Jul | Codabench bot-check page. |
+| BiomedSegFM Interactive / Text | 23 Jul | Both Codabench pages show bot checks. |
+| CVPR CT-Dx | 23 Jul | Codabench bot-check page. |
+| FoundUS | 15 Aug | Codabench bot-check page. |
+| Learn2Reg | 31 Jul | Organizer links are readable, but both PSMAReg and Learn2Breath task hosts show bot checks. Added those direct task sources with null check dates. |
+| MultiSAT | 15 Aug | Organizer retrieval returned no readable content. |
+| CSV2026 | 31 Jul | Historical conference listing does not establish a current participation workflow or exact submission schedule. |
+
+Older dates on dataset/download/publication sources were also preserved unless their actual content was reviewed. HTTP 200, a Join button alone, a public dataset or a completed conference is insufficient to certify a new submission round.
+
+### Discovery and delivery limits
+
+Revisited the MICCAI SIG early accepts, Grand Challenge's first two registry pages, ISBI/MIDL 2027, AAPM, RSNA, WACV, IEEE SP Cup, SIPAIM, JSRT/JRC, AnVIL, Cell Tracking, ImageCLEF and AI4Life hubs, and CVPR/ECCV announcements. The MICCAI conference-list endpoint returned 520 through the web reader; its SIG catalogue was readable. No new challenge was added. The [official Pixels to Prognosis host listing](https://api.unstop.com/hackathons/pixels-to-prognosis-iit-madras-1781358) is a plausible imaging lead, but its prose says **28 Dec** registration while its platform deadline says **28 Nov at 00:00 IST**, before its **5 Dec** quiz. Deferred pending a consistent entry deadline. CVPR workshop proposals and medical paper calls were not treated as participant competitions; AAPM still says new rounds will be announced.
+
+The initial reachability sweep checked **176 URLs** and found the two 404 organizer addresses above. After repairs and new evidence links, the sweep checked **183 URLs with zero reported failures**. The link tool treats protected/authenticated/rate-limited responses as reachable; that result does not clear the bot checks or gated-data limitations. The separate content pass fetched **130 status-related endpoints**, including 112 substantive text/JSON responses, nine bot checks, five empty shells, one Synapse shell, one PDF response and two 404s; targeted follow-ups supplied the repaired pages, revised dates, Phase 2 announcement and planned-schedule PDFs. Read-only browser rendering resolved UMUD's shell without signing in.
+
+Passed final `VALIDATION_TODAY=2026-11-11 npm run verify`: schema and generated-copy validation, **21 unit tests**, internal-link checks and **45 browser checks**; **three viewport-specific instances were intentionally skipped**. The November v1 regression checks that closed entry is hidden from new-team Browse, registered-only restrictions and provisional dates remain visible in comparison, confirmed SIPAIM deadlines export, and provisional CHIMERA deadlines do not. Unit checks also cover provisional BIG-MRI export exclusion, corrected source addresses and separation of conference events from unknown participant cutoffs. Existing desktop/mobile, keyboard, theme, reduced-motion, browser-storage failure, escaping and HTTPS-source checks passed. No accounts, private records, new dependencies, remote services or release configuration were added. Actual registrations, submissions and gated dataset downloads were not exercised. These changes are local; no push or production deployment was performed or claimed.
+
+## 23 July 2026 verification matrix
 
 This matrix records the fresh review performed on 23 July 2026 for the 27 records that previously had no verification date. A record is stamped only when its exact official source page (or the public API behind that official platform page) supports the phase that determines whether the challenge is open, upcoming, rolling, or closed.
 
