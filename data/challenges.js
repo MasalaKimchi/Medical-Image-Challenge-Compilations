@@ -8384,5 +8384,338 @@ window.CHALLENGES = [
         ]
       }
     ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "puma25",
+    "name": "PUMA — Panoptic Segmentation of Nuclei and Tissue in Melanoma",
+    "shortName": "PUMA",
+    "venue": "Grand Challenge · rolling post-challenge benchmark",
+    "platform": "grand-challenge.org",
+    "url": "https://puma.grand-challenge.org/",
+    "statusNote": "Original competition concluded 15 Apr 2025; transitioned into a rolling post-challenge benchmark open for continuous Docker submissions through 15 Apr 2030.",
+    "dataAvailable": "public",
+    "taskType": [
+      "segmentation"
+    ],
+    "modality": [
+      "Histopathology-WSI"
+    ],
+    "anatomy": "skin melanoma",
+    "dimensionality": "2D",
+    "numCases": "315 H&E ROIs (155 primary, 155 metastatic melanoma at 40x)",
+    "datasetSizeGB": null,
+    "scale": "medium",
+    "prizes": "Original 2025 awards concluded; rolling post-challenge leaderboard",
+    "overview": "Panoptic segmentation of tissue regions and nucleus instances (including tumor-infiltrating lymphocytes) in primary and metastatic melanoma H&E histology.",
+    "prizeType": "recognition",
+    "venueFamily": "Standalone",
+    "venueType": "platform",
+    "lastVerifiedISO": "2026-12-13",
+    "sources": [
+      {
+        "id": "official",
+        "label": "PUMA Grand Challenge page",
+        "url": "https://puma.grand-challenge.org/",
+        "type": "platform",
+        "lastCheckedISO": "2026-12-13"
+      }
+    ],
+    "phases": [
+      {
+        "id": "post-challenge",
+        "type": "leaderboard",
+        "label": "Rolling post-challenge submissions",
+        "startISO": "2025-04-15",
+        "endISO": null,
+        "startEstimated": false,
+        "endEstimated": false,
+        "participation": true,
+        "acceptingNewTeams": true,
+        "rolling": true,
+        "state": "active",
+        "sourceIds": [
+          "official"
+        ]
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "luna25",
+    "name": "LUNA25 — Lung Nodule Analysis 2025",
+    "shortName": "LUNA25",
+    "venue": "MICCAI 2025 · post-challenge benchmark",
+    "platform": "grand-challenge.org",
+    "url": "https://luna25.grand-challenge.org/",
+    "statusNote": "Closed testing concluded 31 Jul 2025; post-challenge leaderboard remains open on Grand Challenge for continuous algorithm benchmarking.",
+    "dataAvailable": "public",
+    "taskType": [
+      "classification"
+    ],
+    "modality": [
+      "CT"
+    ],
+    "anatomy": "lung",
+    "dimensionality": "3D",
+    "numCases": "4,069 NLST baseline LDCT scans (training on Zenodo) + European screening test cohorts",
+    "datasetSizeGB": null,
+    "scale": "large",
+    "prizes": "Original 2025 competition concluded; post-challenge benchmark leaderboard",
+    "overview": "Estimate malignancy risk of indeterminate pulmonary nodules (5–15 mm) on low-dose chest CT scans from lung cancer screening trials.",
+    "prizeType": "recognition",
+    "venueFamily": "MICCAI",
+    "venueType": "conference",
+    "lastVerifiedISO": "2026-12-13",
+    "sources": [
+      {
+        "id": "official",
+        "label": "LUNA25 Grand Challenge page",
+        "url": "https://luna25.grand-challenge.org/",
+        "type": "platform",
+        "lastCheckedISO": "2026-12-13"
+      },
+      {
+        "id": "dataset",
+        "label": "LUNA25 public NLST imaging dataset (Zenodo)",
+        "url": "https://zenodo.org/records/14223624",
+        "type": "dataset",
+        "lastCheckedISO": "2026-12-13"
+      }
+    ],
+    "phases": [
+      {
+        "id": "closed-test",
+        "type": "test",
+        "label": "Closed testing phase",
+        "startISO": "2025-07-01",
+        "endISO": "2025-07-31",
+        "startEstimated": false,
+        "endEstimated": false,
+        "participation": true,
+        "acceptingNewTeams": false,
+        "rolling": false,
+        "state": "completed",
+        "sourceIds": [
+          "official"
+        ]
+      },
+      {
+        "id": "post-challenge",
+        "type": "leaderboard",
+        "label": "Post-challenge leaderboard",
+        "startISO": "2025-08-01",
+        "endISO": null,
+        "startEstimated": false,
+        "endEstimated": false,
+        "participation": true,
+        "acceptingNewTeams": true,
+        "rolling": true,
+        "state": "active",
+        "sourceIds": [
+          "official"
+        ]
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "midog25",
+    "name": "MIDOG 2025 — Mitosis Domain Generalization",
+    "shortName": "MIDOG25",
+    "venue": "MICCAI 2025",
+    "platform": "grand-challenge.org",
+    "url": "https://midog2025.grand-challenge.org/",
+    "statusNote": "Final Docker and abstract submissions closed 1 Sep 2025 (extended from 31 Aug). Track 1 covers mitosis detection across domains; Track 2 covers atypical mitosis classification.",
+    "dataAvailable": "public",
+    "taskType": [
+      "detection",
+      "classification"
+    ],
+    "modality": [
+      "Histopathology-WSI"
+    ],
+    "anatomy": "multi-tumor pathology",
+    "dimensionality": "2D",
+    "numCases": "503 training cases (MIDOG++) + 120 multi-tumor human and veterinary test cases",
+    "datasetSizeGB": null,
+    "scale": "medium",
+    "prizes": "Top teams recognized at MICCAI 2025",
+    "overview": "Domain-generalizable mitotic figure detection in whole-slide images and classification of normal vs. atypical mitotic figures across human and veterinary tumors.",
+    "prizeType": "recognition",
+    "venueFamily": "MICCAI",
+    "venueType": "conference",
+    "lastVerifiedISO": "2026-12-13",
+    "sources": [
+      {
+        "id": "official",
+        "label": "MIDOG 2025 Grand Challenge page",
+        "url": "https://midog2025.grand-challenge.org/",
+        "type": "platform",
+        "lastCheckedISO": "2026-12-13"
+      }
+    ],
+    "phases": [
+      {
+        "id": "registration",
+        "type": "registration",
+        "label": "Participant registration",
+        "startISO": null,
+        "endISO": "2025-08-14",
+        "startEstimated": false,
+        "endEstimated": false,
+        "participation": true,
+        "acceptingNewTeams": true,
+        "rolling": false,
+        "state": "completed",
+        "sourceIds": [
+          "official"
+        ]
+      },
+      {
+        "id": "final",
+        "type": "final-submission",
+        "label": "Final Docker and abstract submission",
+        "startISO": "2025-08-15",
+        "endISO": "2025-09-01",
+        "startEstimated": false,
+        "endEstimated": false,
+        "participation": true,
+        "acceptingNewTeams": false,
+        "rolling": false,
+        "state": "completed",
+        "sourceIds": [
+          "official"
+        ]
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "ai4life-mdc25",
+    "name": "AI4Life MDC25 — Microscopy Supervised Denoising",
+    "shortName": "AI4Life MDC25",
+    "venue": "AI4Life / Euro-BioImaging 2025",
+    "platform": "grand-challenge.org",
+    "url": "https://ai4life-mdc25.grand-challenge.org/",
+    "statusNote": "Final submissions closed 31 Aug 2025 after an extension from 12 Aug 2025.",
+    "dataAvailable": "public",
+    "taskType": [
+      "denoising",
+      "restoration"
+    ],
+    "modality": [
+      "Microscopy"
+    ],
+    "anatomy": "cellular microscopy",
+    "dimensionality": "mixed",
+    "numCases": "Paired noisy and clean ground-truth biological microscopy datasets",
+    "datasetSizeGB": null,
+    "scale": "medium",
+    "prizes": "Community recognition via Euro-BioImaging / AI4Life",
+    "overview": "Supervised denoising of biological microscopy images using paired noisy and clean reference acquisitions across diverse imaging modalities.",
+    "prizeType": "recognition",
+    "venueFamily": "Standalone",
+    "venueType": "platform",
+    "lastVerifiedISO": "2026-12-13",
+    "sources": [
+      {
+        "id": "official",
+        "label": "AI4Life MDC25 Grand Challenge page",
+        "url": "https://ai4life-mdc25.grand-challenge.org/",
+        "type": "platform",
+        "lastCheckedISO": "2026-12-13"
+      },
+      {
+        "id": "organizer",
+        "label": "AI4Life Challenges portal",
+        "url": "https://ai4life.eurobioimaging.eu/challenges/",
+        "type": "organizer",
+        "lastCheckedISO": "2026-12-13"
+      }
+    ],
+    "phases": [
+      {
+        "id": "final",
+        "type": "final-submission",
+        "label": "Final submission",
+        "startISO": null,
+        "endISO": "2025-08-31",
+        "startEstimated": false,
+        "endEstimated": false,
+        "participation": true,
+        "acceptingNewTeams": true,
+        "rolling": false,
+        "state": "completed",
+        "sourceIds": [
+          "official",
+          "organizer"
+        ]
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "ai4life-cidc25",
+    "name": "AI4Life CIDC25 — Calcium Imaging Denoising",
+    "shortName": "AI4Life CIDC25",
+    "venue": "AI4Life / Euro-BioImaging 2025",
+    "platform": "grand-challenge.org",
+    "url": "https://ai4life-cidc25.grand-challenge.org/",
+    "statusNote": "2025 calcium imaging denoising challenge hosted by AI4Life and Euro-BioImaging; competition phase completed.",
+    "dataAvailable": "public",
+    "taskType": [
+      "denoising",
+      "restoration"
+    ],
+    "modality": [
+      "Microscopy"
+    ],
+    "anatomy": "neuronal and cellular activity",
+    "dimensionality": "2D+t",
+    "numCases": "Synthetic and experimental calcium imaging microscopy recordings",
+    "datasetSizeGB": null,
+    "scale": "medium",
+    "prizes": "Community recognition via Euro-BioImaging / AI4Life",
+    "overview": "Denoise calcium imaging microscopy recordings while preserving cell morphology and spatio-temporal neuronal activity traces.",
+    "prizeType": "recognition",
+    "venueFamily": "Standalone",
+    "venueType": "platform",
+    "lastVerifiedISO": "2026-12-13",
+    "sources": [
+      {
+        "id": "official",
+        "label": "AI4Life CIDC25 Grand Challenge page",
+        "url": "https://ai4life-cidc25.grand-challenge.org/",
+        "type": "platform",
+        "lastCheckedISO": "2026-12-13"
+      },
+      {
+        "id": "organizer",
+        "label": "AI4Life Challenges portal",
+        "url": "https://ai4life.eurobioimaging.eu/challenges/",
+        "type": "organizer",
+        "lastCheckedISO": "2026-12-13"
+      }
+    ],
+    "phases": [
+      {
+        "id": "final",
+        "type": "final-submission",
+        "label": "2025 competition",
+        "startISO": null,
+        "endISO": null,
+        "startEstimated": false,
+        "endEstimated": false,
+        "participation": true,
+        "acceptingNewTeams": false,
+        "rolling": false,
+        "state": "completed",
+        "sourceIds": [
+          "official",
+          "organizer"
+        ]
+      }
+    ]
   }
 ];

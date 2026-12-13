@@ -266,3 +266,22 @@ test("December entry search shows vendor restrictions and excludes planned launc
   await page.locator('#scopeNav [data-scope="all"]').click();
   await expect(rows(page)).toHaveAttribute("data-id", "pankcc27");
 });
+
+test("v1 snapshot strip, modality chips, and modal phase timeline work", async ({ page }) => {
+  await page.goto("/v1/");
+  await expect(page.locator("#snapshotStrip .stat-pill")).toHaveCount(4);
+  await expect(page.locator("#snapshotStrip .stat-value").nth(3)).toHaveText(String(challenges.length));
+  await expect(page.locator("#scopeNav")).toHaveClass(/has-indicator/);
+  await expect(page.locator("#modalityChips .modality-chip")).toHaveCount(6);
+  const firstChip = page.locator("#modalityChips .modality-chip").first();
+  const modKey = await firstChip.getAttribute("data-chip-modality");
+  await firstChip.click();
+  await expect(firstChip).toHaveAttribute("aria-pressed", "true");
+  await expect(page.locator("#modalityFilter")).toHaveValue(modKey);
+  await firstChip.click();
+  await expect(page.locator("#modalityFilter")).toHaveValue("");
+  await rows(page).first().locator(".card-details-button").click();
+  await expect(page.locator("#detailDialog .phase-timeline .phase-step").first()).toBeVisible();
+  await expect(page.locator("#detailDialog .vram-meter .vram-bar")).toHaveCount(4);
+  await page.keyboard.press("Escape");
+});

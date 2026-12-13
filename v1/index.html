@@ -14,7 +14,7 @@
   <link rel="icon" type="image/svg+xml" href="../favicon.svg">
   <link rel="stylesheet" href="styles.css">
   <script>
-    try { const theme = localStorage.getItem("imagingPreviewTheme"); document.documentElement.dataset.theme = ["light", "dark"].includes(theme) ? theme : (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); }
+    try { const t = localStorage.getItem("imagingPreviewTheme"); document.documentElement.dataset.theme = ["light", "dark"].includes(t) ? t : (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); }
     catch { document.documentElement.dataset.theme = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"; }
   </script>
 </head>
@@ -41,9 +41,36 @@
   </header>
   <main id="main" class="main">
     <section class="intro" aria-labelledby="pageTitle">
-      <p class="eyebrow">Medical imaging. Open opportunities.</p>
-      <h1 id="pageTitle">Find your next challenge.</h1>
-      <p class="intro-copy">See what you can join. Know what comes next.</p>
+      <div class="intro-grid">
+        <div class="intro-text">
+          <p class="eyebrow">Medical imaging. Open opportunities.</p>
+          <h1 id="pageTitle">Find your next challenge.</h1>
+          <p class="intro-copy">See what you can join. Know what comes next.</p>
+        </div>
+        <div id="heroVisual" class="intro-visual" aria-hidden="true">
+          <svg viewBox="0 0 250 156" fill="none">
+            <defs>
+              <linearGradient id="scanSweep" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="var(--join)" stop-opacity="0"/><stop offset="85%" stop-color="var(--join)" stop-opacity=".24"/><stop offset="100%" stop-color="var(--join)" stop-opacity=".75"/></linearGradient>
+              <clipPath id="sliceClip"><rect x="20" y="22" width="90" height="90" rx="14"/></clipPath>
+            </defs>
+            <g class="slice-layer slice-back"><rect x="34" y="8" width="90" height="90" rx="14" fill="var(--soft)" fill-opacity=".45" stroke="currentColor" stroke-opacity=".14" stroke-width="1.2"/></g>
+            <g class="slice-layer slice-mid"><rect x="27" y="15" width="90" height="90" rx="14" fill="var(--surface)" fill-opacity=".7" stroke="var(--accent)" stroke-opacity=".22" stroke-width="1.3"/></g>
+            <g class="slice-layer slice-front">
+              <rect x="20" y="22" width="90" height="90" rx="14" fill="var(--surface)" stroke="currentColor" stroke-opacity=".22" stroke-width="1.5"/>
+              <path d="M29 37v-6h6M95 31h6v6M29 97v6h6M95 103h6v-6" stroke="var(--accent)" stroke-opacity=".6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <ellipse cx="65" cy="67" rx="26" ry="20" stroke="currentColor" stroke-opacity=".18" stroke-width="1.4" stroke-dasharray="3 3"/>
+              <path class="roi-contour" d="M53 64c2-8 11-12 19-8 7 3 9 12 4 19-5 7-15 8-21 2-4-4-4-9-2-13Z" fill="var(--join)" fill-opacity=".14" stroke="var(--join)" stroke-width="2" stroke-linecap="round"/>
+              <circle class="roi-seed" cx="64" cy="66" r="3.5" fill="var(--join)"/>
+              <path d="M65 34v10M65 90v10M32 67h10M88 67h10" stroke="var(--accent)" stroke-opacity=".45" stroke-width="1.4" stroke-linecap="round"/>
+              <g clip-path="url(#sliceClip)"><rect class="scan-beam" x="20" y="22" width="90" height="22" fill="url(#scanSweep)"/></g>
+            </g>
+            <rect x="132" y="24" width="106" height="36" rx="10" fill="var(--surface)" stroke="currentColor" stroke-opacity=".16" stroke-width="1.4"/><circle class="telemetry-dot" cx="149" cy="42" r="5" fill="var(--join)"/><path d="M162 38h52M162 46h34" stroke="currentColor" stroke-opacity=".38" stroke-width="2" stroke-linecap="round"/>
+            <rect x="132" y="70" width="106" height="36" rx="10" fill="var(--surface)" stroke="currentColor" stroke-opacity=".16" stroke-width="1.4"/><circle cx="149" cy="88" r="5" fill="var(--accent)"/><path d="M162 84h58M162 92h40" stroke="currentColor" stroke-opacity=".38" stroke-width="2" stroke-linecap="round"/>
+            <path d="M26 134h206" stroke="currentColor" stroke-opacity=".14" stroke-width="2" stroke-linecap="round"/><path d="M26 134h108" stroke="var(--join)" stroke-width="2.5" stroke-linecap="round"/><circle class="timeline-node" cx="134" cy="134" r="4.5" fill="var(--join)"/><circle cx="192" cy="134" r="4" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+          </svg>
+        </div>
+      </div>
+      <div id="snapshotStrip" class="snapshot-strip" aria-label="Catalog summary"></div>
     </section>
     <section class="discovery" aria-label="Find challenges">
       <div class="search-line">
@@ -61,6 +88,7 @@
           </div>
         </details>
       </div>
+      <div id="modalityChips" class="modality-chips" role="group" aria-label="Quick modality filter"></div>
       <nav id="scopeNav" class="scope-nav" aria-label="Participation filter">
         <button type="button" data-scope="join" aria-pressed="true">Join now</button>
         <button type="button" data-scope="upcoming" aria-pressed="false">Upcoming</button>
