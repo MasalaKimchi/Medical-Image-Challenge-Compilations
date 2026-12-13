@@ -24,17 +24,15 @@ Know a challenge we should track? [Suggest it](https://github.com/MasalaKimchi/M
 
 ## Coverage snapshot
 
-**13 December 2026** · 81 records. The [spatial transcriptomics review](data/EVIDENCE.md#13-december-2026-spatial-transcriptomics-review) adds STP 2026. Individual pre-registration is available. Search all challenges for STP until formal team entry is confirmed.
+**13 December 2026** · 86 challenges. The [December review](data/EVIDENCE.md#13-december-2026-catalog-review) confirms current information for 72 records. Fourteen retain earlier verification dates. There are 10 rolling benchmarks, 13 open rounds, 13 upcoming or unconfirmed challenges and 50 closed entries. Twenty allow new entrants subject to eligibility, including the vendor-only LUNOVO26 benchmark.
 
-### Previous full review
-
-Catalog and status snapshot updated **11 November 2026**. The catalog contains **80 records**; this refresh corrects participation dates, source addresses and stale status notes.
+JRC entry closes **18 December** at 17:00 JST. PANKCC registration is scheduled for **14 December**. ThorSynth accepts requests through **1 February 2027**. Search all challenges for [STP 2026](data/EVIDENCE.md#13-december-2026-spatial-transcriptomics-review). Its individual interest form is available ahead of the planned **20 December** launch.
 
 | Venue family | Challenges tracked |
 |---|---:|
 | MICCAI | 45 |
 | Standalone | 10 |
-| ISBI | 9 |
+| ISBI | 14 |
 | CVPR | 3 |
 | RSNA | 2 |
 | MIDL | 1 |
@@ -45,17 +43,12 @@ Catalog and status snapshot updated **11 November 2026**. The catalog contains *
 | SIPAIM | 1 |
 | NeurIPS | 1 |
 | ImageCLEF | 4 |
-| **Total** | **80** |
-
-**70 of 80** records have status verification dated 11 November; **10 retain older checks** because their sources were blocked, incomplete or insufficient to confirm participation. The refresh repairs the CXR-LT and EndoUC organizer links, resolves SIPAIM's conflicting final dates and records CHIMERA Phase 2's provisional schedule. Dataset sizes and downloads were not comprehensively revalidated. Coverage remains non-exhaustive; the [source and keyword plan](data/SOURCES.md#discovery-keywords-and-scope) records search areas and exclusions.
-
-Derived status on 11 November: **10 live, 13 open, 11 upcoming or awaiting confirmation, and 46 closed**. **20** records then allowed new-team entry, including ongoing benchmarks. SIPAIM, FaceVitals and CLEAR-EC have active rounds for registered or advancing teams only. PRISM-AI submissions have closed. Learn2Reg and DoseRAD availability remains unconfirmed; all four ImageCLEF 2027 task schedules remain TBA. See the [November evidence](data/EVIDENCE.md#11-november-2026-source-and-date-refresh) for corrections and unresolved checks.
-
-Near-term actions include SIPAIM final submissions (**13 Nov, registered teams**), optional OWL/CVPath short papers (**13 Nov, extended**), UMUD (**14 Nov, 23:00 UTC**), CLEAR-EC (**15 Nov, advancing teams**), OWL scored testing and FaceVitals Phase 1 (**30 Nov**), Light My Cells 2 final evaluation (**13 Dec**), and JRC entry (**18 Dec**). CHIMERA Phase 2 lists validation from **15 Nov** and a **15 Dec provisional deadline**; new-team admission is unconfirmed and provisional dates are omitted from calendar exports. Cell Map DREAM closes **1 Feb 2027** and COBRA **15 Feb**. BIG-MRI still warns of delayed access; the MICCAI 2027 FeTS/TriALS schedules remain planned. No newly open CVPR or ECCV participant competition was verified.
+| STP | 1 |
+| **Total** | **86** |
 
 ## The Tracker
 
-The tracker presents 81 challenges as filterable cards. Highlights include:
+The tracker presents 86 challenges as filterable cards. Highlights include:
 
 - **Derived status filters** — live benchmarks, active phases, upcoming calls, and closed events, calculated from structured phase dates.
 - **Dataset details and evidence** — case counts appear on cards; expand “Dataset & sources” for verified size, input format, platform, and direct source links. Access distinguishes public data, approval requirements, closed registration, future release, and organizer-held evaluation.

@@ -14,7 +14,7 @@ test("October review distinguishes new entry, restricted testing, and unconfirme
   }
   assert.equal(state("clearec26").status, "open");
   assert.equal(state("clearec26").canJoinNow, false);
-  for (const id of ["fets27", "trials-report27", "bigmri26", "topbrainv2", "chimera-agent26", "learn2reg26", "doserad26"]) {
+  for (const id of ["fets27", "trials-report27", "bigmri26", "topbrainv2", "chimera-agent26", "learn2reg26"]) {
     assert.equal(state(id).status, "upcoming", id);
     assert.equal(state(id).canJoinNow, false, id);
   }
@@ -34,9 +34,9 @@ test("scored deadlines stay separate from debugging windows and unspecified date
   assert.equal(state("fets27").finalSubmissionDeadline, "2027-07-31");
   assert.equal(state("trials-report27").finalSubmissionDeadline, "2027-09-10");
   assert.equal(state("topbrainv2").finalSubmissionDeadline, null);
-  assert.equal(get("chimera-agent26").phases.find((phase) => phase.id === "round-2").startISO, null);
-  assert.equal(get("chimera-agent26").phases.find((phase) => phase.id === "round-2").endISO, "2026-12-15");
-  assert.equal(get("chimera-agent26").phases.find((phase) => phase.id === "round-2").endEstimated, true);
+  assert.equal(get("chimera-agent26").phases.find((phase) => phase.id === "round-2").startISO, "2027-01-10");
+  assert.equal(get("chimera-agent26").phases.find((phase) => phase.id === "round-2").endISO, null);
+  assert.equal(get("chimera-agent26").phases.find((phase) => phase.id === "round-2").startEstimated, true);
 });
 
 test("additional events preserve eligibility and resolved deadlines", () => {
@@ -44,7 +44,7 @@ test("additional events preserve eligibility and resolved deadlines", () => {
   assert.equal(deriveChallengeState(get("facevitals27"), "2026-10-26").canJoinNow, false);
   assert.equal(state("prisma26").status, "open");
   assert.equal(state("prisma26").canJoinNow, false);
-  assert.equal(state("prisma26").finalSubmissionDeadline, "2026-11-09");
+  assert.equal(state("prisma26").finalSubmissionDeadline, null);
   assert.equal(get("prisma26").dataAvailable, "evaluation-only");
   assert.equal(state("sipaimtem26").nextJoinDeadline, "2026-11-09");
   assert.equal(state("sipaimtem26").finalSubmissionDeadline, "2026-11-13");
@@ -74,7 +74,7 @@ test("expanded discovery separates ongoing evaluation from announced shared task
     const result = deriveChallengeState(get(id), "2026-10-26");
     assert.equal(result.status, "live", id);
     assert.equal(result.canJoinNow, true, id);
-    assert.equal(result.finalSubmissionDeadline, null, id);
+    assert.equal(result.finalSubmissionDeadline, id === "imageclefcaption27" ? "2027-04-30" : null, id);
     assert.notEqual(get(id).prizeType, "cash", id);
   }
   for (const id of ["imageclefcaption27", "imageclefgans27", "medvqagi27", "mediqa-magic27"]) {
@@ -82,9 +82,9 @@ test("expanded discovery separates ongoing evaluation from announced shared task
     const result = deriveChallengeState(challenge, "2026-10-26");
     assert.equal(result.status, "upcoming", id);
     assert.equal(result.canJoinNow, false, id);
-    assert.equal(result.finalSubmissionDeadline, null, id);
+    assert.equal(result.finalSubmissionDeadline, id === "imageclefcaption27" ? "2027-04-30" : null, id);
     assert.equal(challenge.dataAvailable, "not-yet-released", id);
-    assert.ok(challenge.phases.every(p => p.startISO === null && p.endISO === null), id);
+    assert.equal(challenge.phases.find(p => p.type === "event").startISO, "2027-09-14");
   }
   assert.equal(get("celltracking").phases.find(p => p.id === "linking").startISO, "2026-10-15");
   assert.equal(get("drac22").datasetSizeGB, 2.239);
@@ -93,7 +93,7 @@ test("expanded discovery separates ongoing evaluation from announced shared task
 
 test("November review separates closed entry, active restricted rounds, and provisional dates", () => {
   const november = id => deriveChallengeState(get(id), "2026-11-11");
-  assert.equal(november("prisma26").status, "closed");
+  assert.equal(november("prisma26").canJoinNow, false);
   for (const id of ["sipaimtem26", "facevitals27", "clearec26"]) {
     assert.equal(november(id).status, "open", id);
     assert.equal(november(id).canJoinNow, false, id);
@@ -133,4 +133,16 @@ test("STP interest form does not establish formal team entry", () => {
   assert.equal(review.canJoinNow, false);
   assert.equal(stp.phases.find(p => p.type === "registration").endISO, null);
   assert.equal(stp.phases.find(p => p.type === "test").endISO, "2027-03-05");
+});
+
+test("December review separates benchmark access, team deadlines and planned launches", () => {
+  const now = id => deriveChallengeState(get(id), "2026-12-13");
+  assert.equal(now("doserad26").canJoinNow, true);
+  assert.equal(now("thorsynth27").nextJoinDeadline, "2027-02-01");
+  assert.equal(now("pankcc27").finalSubmissionDeadline, "2027-02-22");
+  for (const id of ["pankcc27", "prisma26", "lightmycells2", "chimera-agent26"]) {
+    assert.equal(now(id).canJoinNow, false, id);
+  }
+  assert.equal(now("lightmycells2").status, "open");
+  assert.equal(get("chimera-agent26").phases.find(p => p.id === "validation-2").endISO, "2027-01-10");
 });

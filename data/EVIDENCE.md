@@ -1,5 +1,15 @@
 # Official-source verification evidence
 
+## 13 December 2026 catalog review
+
+Reviewed the 81 existing entries and added five. The catalog now has 86 records, with December status evidence for 72. Source links and individual check dates are stored in challenges.json. The automated probe passed 192 of 194 URLs. Both failures (CMRx and WBCBench) returned HTTP 200 on direct retry. WBCBench confirms winners on 11 April. Access-controlled downloads, registration completion and submissions were not tested.
+
+- [ISBI 2027](https://biomedicalimaging.org/2027/challenges/) lists six challenges. Added agent-based ultrasound and EndoDepth-X with entry unconfirmed. The [PANKCC timeline](https://pankcc.pinkcc.com/challenge/timeline) loads dynamically and lists 14 Dec registration, 18 Dec training data and 22 Feb submissions. [ThorSynth](https://thorsynth.github.io/rules.html) moved training to 14 Dec. Its published schedule gives 1 Feb registration and 20 Feb testing deadlines. Approval and a signed data agreement are required. Light My Cells 2 and Cell Tracking are confirmed in the programme.
+- [Grand Challenge](https://grand-challenge.org/challenges/) lists DoseRAD post-challenge submissions and Light My Cells 2 evaluation as accepting submissions. CLEAR-EC and OWL are complete. [LUNOVO](https://lunovo26.grand-challenge.org/how-to-participate/) requires a CE-certified product and a research agreement. TopBrain lists stenosis testing from 25 Dec. The overall platform end is not an exact submission deadline.
+- [CHIMERA](https://chimera-agent.grand-challenge.org/chimera-agent-phase-2/) moved validation to 15 Dec–10 Jan provisionally. Test closing date unknown. PRISM-AI replaced its November cutoff with an undated December test and still excludes new teams. COBRA preliminary testing moved to 16 Jan. BIG-MRI has no confirmed replacement date.
+- [ImageCLEF Caption](https://www.imageclef.org/2027/medical/caption) plans January registration and 30 April runs. Other medical tasks still lack run deadlines. Conference dates are separate.
+- Fourteen older checks remain. BraTS, FLARE, Learn2Reg, FMC-UIA, both BioMedSeg tasks, CVPR CT diagnosis, FoundUS, MultiSAT and UMUD lacked substantive current host confirmation. CSV and PANORAMA lacked fresh participation evidence. FeTS and TriALS retain the prior design document review. Historical competition closure does not rule out future benchmark rounds.
+
 ## 13 December 2026 spatial transcriptomics review
 
 [STP 2026](https://wang-lab.hkust.edu.hk/others/STPChallenge2026/index.html) lists individual pre-registration from 5 December, data and development from 20 December through 20 February 2027, then testing from 21 February through 5 March. The [live form](https://ust.az1.qualtrics.com/jfe/form/SV_6yX6egA85d3ZTZI) collects interest only. No closing date given. Formal registration follows launch. Data and Codabench links pending. No form submitted. Track 2 adds tissue images to spatial RNA for protein prediction. Check public release and data agreement requirements before entering.

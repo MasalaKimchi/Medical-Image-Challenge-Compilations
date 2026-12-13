@@ -254,3 +254,15 @@ test("v1 remains readable and operable on narrow screens and in dark mode", asyn
   await expect(page.getByLabel("Task", { exact: true })).toBeVisible();
   expect(await page.evaluate(() => document.documentElement.scrollWidth > document.documentElement.clientWidth)).toBe(false);
 });
+
+test("December entry search shows vendor restrictions and excludes planned launches", async ({ page }) => {
+  await page.clock.setFixedTime(new Date("2026-12-13T16:00:00Z"));
+  await page.goto("/v1/?search=LUNOVO");
+  await rows(page).locator(".row-title").click();
+  await expect(page.locator("#dialogBody")).toContainText("CE-certified");
+  await page.keyboard.press("Escape");
+  await page.goto("/v1/?search=PANKCC");
+  await expect(rows(page)).toHaveCount(0);
+  await page.locator('#scopeNav [data-scope="all"]').click();
+  await expect(rows(page)).toHaveAttribute("data-id", "pankcc27");
+});

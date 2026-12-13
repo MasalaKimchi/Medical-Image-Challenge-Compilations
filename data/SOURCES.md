@@ -1,5 +1,9 @@
 # Bi-weekly source sweep
 
+## 13 December 2026 full review
+
+Reviewed source pages across the directory and checked the ISBI 2027 programme, Grand Challenge listings, platform status feeds and ImageCLEF task schedules. Added five entries and retained earlier check dates where evidence was insufficient. See the [December review](EVIDENCE.md#13-december-2026-catalog-review).
+
 ## 13 December 2026 targeted update
 
 Search spatial transcriptomics, spatial proteomics, tissue image prediction and spatial cell segmentation. Added STP 2026 after checking organizer rules and the individual interest form. [Review evidence](EVIDENCE.md#13-december-2026-spatial-transcriptomics-review).
