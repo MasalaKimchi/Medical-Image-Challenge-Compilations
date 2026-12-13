@@ -125,3 +125,12 @@ test("repaired organizer sources do not turn conference dates into participant c
     assert.equal(deriveChallengeState(get(id), "2026-11-11").status, "closed", id);
   }
 });
+
+test("STP interest form does not establish formal team entry", () => {
+  const stp = get("stp26");
+  const review = deriveChallengeState(stp, "2026-12-13");
+  assert.equal(review.status, "upcoming");
+  assert.equal(review.canJoinNow, false);
+  assert.equal(stp.phases.find(p => p.type === "registration").endISO, null);
+  assert.equal(stp.phases.find(p => p.type === "test").endISO, "2027-03-05");
+});

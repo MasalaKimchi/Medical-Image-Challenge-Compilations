@@ -7713,5 +7713,102 @@
         ]
       }
     ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "stp26",
+    "name": "STP Challenge 2026 — Spatial transcriptomics and proteomics",
+    "shortName": "STP 2026",
+    "venue": "HKUST · Fudan University · Bioinformatics Society of Hong Kong",
+    "platform": "Codabench",
+    "url": "https://wang-lab.hkust.edu.hk/others/STPChallenge2026/index.html",
+    "statusNote": "Individual interest form available from 5 Dec. Formal team entry follows launch on 20 Dec. One team per research group, up to three members. Students need supervisor permission. Data and scoring links pending.",
+    "dataAvailable": "not-yet-released",
+    "taskType": [
+      "prediction"
+    ],
+    "modality": [
+      "Tissue imaging",
+      "Spatial transcriptomics",
+      "Spatial proteomics"
+    ],
+    "anatomy": "Unspecified",
+    "dimensionality": "Spatial",
+    "numCases": "Paired datasets, counts pending",
+    "datasetSizeGB": null,
+    "scale": "unknown",
+    "prizes": "No prize announced",
+    "overview": "Predict spatial protein abundance from RNA with or without tissue images, or predict gene expression from proteins. Data agreement required. Docker archive and methods paper must be releasable publicly. Top teams must publish code. Independent publications require provider consent.",
+    "prizeType": "none",
+    "venueFamily": "STP",
+    "venueType": "platform",
+    "lastVerifiedISO": "2026-12-13",
+    "sources": [
+      {
+        "id": "official",
+        "label": "STP tracks, timeline and rules",
+        "url": "https://wang-lab.hkust.edu.hk/others/STPChallenge2026/index.html",
+        "type": "organizer",
+        "lastCheckedISO": "2026-12-13"
+      },
+      {
+        "id": "form",
+        "label": "Individual interest form",
+        "url": "https://ust.az1.qualtrics.com/jfe/form/SV_6yX6egA85d3ZTZI",
+        "type": "organizer",
+        "lastCheckedISO": "2026-12-13"
+      }
+    ],
+    "phases": [
+      {
+        "id": "registration",
+        "type": "registration",
+        "label": "Individual pre-registration only",
+        "startISO": "2026-12-05",
+        "endISO": null,
+        "startEstimated": false,
+        "endEstimated": false,
+        "participation": false,
+        "acceptingNewTeams": false,
+        "rolling": false,
+        "state": "active",
+        "sourceIds": [
+          "official",
+          "form"
+        ]
+      },
+      {
+        "id": "development",
+        "type": "development",
+        "label": "Data release and development",
+        "startISO": "2026-12-20",
+        "endISO": "2027-02-20",
+        "startEstimated": false,
+        "endEstimated": false,
+        "participation": true,
+        "acceptingNewTeams": false,
+        "rolling": false,
+        "state": "upcoming",
+        "sourceIds": [
+          "official"
+        ]
+      },
+      {
+        "id": "test",
+        "type": "test",
+        "label": "Testing, Docker archive and methods paper",
+        "startISO": "2027-02-21",
+        "endISO": "2027-03-05",
+        "startEstimated": false,
+        "endEstimated": false,
+        "participation": true,
+        "acceptingNewTeams": false,
+        "rolling": false,
+        "state": "upcoming",
+        "sourceIds": [
+          "official"
+        ]
+      }
+    ]
   }
 ]

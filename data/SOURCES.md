@@ -1,5 +1,9 @@
 # Bi-weekly source sweep
 
+## 13 December 2026 targeted update
+
+Search spatial transcriptomics, spatial proteomics, tissue image prediction and spatial cell segmentation. Added STP 2026 after checking organizer rules and the individual interest form. [Review evidence](EVIDENCE.md#13-december-2026-spatial-transcriptomics-review).
+
 This tracker combines broad discovery searches with a **source-first review**. A challenge is added or moved to `open` only when its official organizer or hosting page supports that status. Aggregators and social posts can suggest leads, but they are not sufficient evidence on their own. Coverage is not exhaustive: older records retain their real verification dates, and inaccessible or contradictory sources remain explicit gaps.
 
 ## Sources checked every two weeks

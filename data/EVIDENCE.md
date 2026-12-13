@@ -1,5 +1,11 @@
 # Official-source verification evidence
 
+## 13 December 2026 spatial transcriptomics review
+
+[STP 2026](https://wang-lab.hkust.edu.hk/others/STPChallenge2026/index.html) lists individual pre-registration from 5 December, data and development from 20 December through 20 February 2027, then testing from 21 February through 5 March. The [live form](https://ust.az1.qualtrics.com/jfe/form/SV_6yX6egA85d3ZTZI) collects interest only. No closing date given. Formal registration follows launch. Data and Codabench links pending. No form submitted. Track 2 adds tissue images to spatial RNA for protein prediction. Check public release and data agreement requirements before entering.
+
+The [HCA segmentation hackathon](https://openproblems.bio/events/2026-05_hca_spatial_segmentation/) produced a benchmark in May. No new competition window established. This focused review leaves other verification dates unchanged.
+
 ## 11 November 2026 source and date refresh
 
 Review date: **2026-11-11, America/New_York**. The catalog remains at **80 records**. **70** status records were reverified; **10** retain their real previous verification dates. On this date the shared rules derive **10 live, 13 open, 11 upcoming/awaiting confirmation and 46 closed** records. **20** allow new-team entry; the three other active records are restricted rounds. Status verification does not certify downloads, dataset counts, registration or a successful submission.
